@@ -1,0 +1,37 @@
+fundId,underlyingId,name,sector,assetClass,weight,asOf
+F:ATLAS,NSE:HDFCBANK,HDFC Bank,Financials,equity,0.18,2026-11-15
+F:ATLAS,NSE:ICICIBANK,ICICI Bank,Financials,equity,0.14,2026-11-15
+F:ATLAS,NSE:RELIANCE,Reliance Industries,Energy,equity,0.13,2026-11-15
+F:ATLAS,NSE:INFY,Infosys,Technology,equity,0.1,2026-11-15
+F:ATLAS,NSE:TCS,Tata Consultancy Services,Technology,equity,0.08,2026-11-15
+F:ATLAS,NSE:BHARTIARTL,Bharti Airtel,Communication,equity,0.08,2026-11-15
+F:ATLAS,NSE:LT,Larsen & Toubro,Industrials,equity,0.06,2026-11-15
+F:ATLAS,NSE:ITC,ITC,Consumer staples,equity,0.05,2026-11-15
+F:ATLAS,CASH:INR,Cash (INR),Cash,cash,0.04,2026-11-15
+F:CEDAR,NSE:HDFCBANK,HDFC Bank,Financials,equity,0.2,2026-11-15
+F:CEDAR,NSE:ICICIBANK,ICICI Bank,Financials,equity,0.18,2026-11-15
+F:CEDAR,NSE:RELIANCE,Reliance Industries,Energy,equity,0.16,2026-11-15
+F:CEDAR,NSE:TCS,Tata Consultancy Services,Technology,equity,0.1,2026-11-15
+F:CEDAR,NSE:INFY,Infosys,Technology,equity,0.08,2026-11-15
+F:CEDAR,NSE:LT,Larsen & Toubro,Industrials,equity,0.06,2026-11-15
+F:CEDAR,NSE:ITC,ITC,Consumer staples,equity,0.06,2026-11-15
+F:CEDAR,CASH:INR,Cash (INR),Cash,cash,0.04,2026-11-15
+F:INDEX,NSE:HDFCBANK,HDFC Bank,Financials,equity,0.15,2026-11-15
+F:INDEX,NSE:RELIANCE,Reliance Industries,Energy,equity,0.12,2026-11-15
+F:INDEX,NSE:ICICIBANK,ICICI Bank,Financials,equity,0.1,2026-11-15
+F:INDEX,NSE:INFY,Infosys,Technology,equity,0.08,2026-11-15
+F:INDEX,NSE:TCS,Tata Consultancy Services,Technology,equity,0.07,2026-11-15
+F:INDEX,NSE:BHARTIARTL,Bharti Airtel,Communication,equity,0.07,2026-11-15
+F:INDEX,NSE:LT,Larsen & Toubro,Industrials,equity,0.06,2026-11-15
+F:INDEX,NSE:ITC,ITC,Consumer staples,equity,0.05,2026-11-15
+F:INDEX,NSE:ASIANPAINT,Asian Paints,Consumer discretionary,equity,0.05,2026-11-15
+F:INDEX,NSE:MARUTI,Maruti Suzuki,Consumer discretionary,equity,0.04,2026-11-15
+F:INDEX,NSE:SUNPHARMA,Sun Pharma,Healthcare,equity,0.03,2026-11-15
+F:INDEX,CASH:INR,Cash (INR),Cash,cash,0.04,2026-11-15
+F:QUALITY,NSE:HDFCBANK,HDFC Bank,Financials,equity,0.18,2026-11-15
+F:QUALITY,NSE:ICICIBANK,ICICI Bank,Financials,equity,0.13,2026-11-15
+F:QUALITY,NSE:INFY,Infosys,Technology,equity,0.18,2026-11-15
+F:QUALITY,NSE:TCS,Tata Consultancy Services,Technology,equity,0.14,2026-11-15
+F:QUALITY,NSE:LT,Larsen & Toubro,Industrials,equity,0.11,2026-11-15
+F:QUALITY,NSE:ITC,ITC,Consumer staples,equity,0.1,2026-11-15
+F:QUALITY,CASH:INR,Cash (INR),Cash,cash,0.05,2026-11-15

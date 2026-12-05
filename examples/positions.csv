@@ -1,0 +1,9 @@
+positionId,instrumentId,name,kind,value,sector,account,asOf
+P-1,F:ATLAS,Atlas Flexicap · demo,fund,515577.61,,Investment account A,2026-11-30
+P-2,F:CEDAR,Cedar Largecap · demo,fund,429648.01,,Investment account B,2026-11-30
+P-3,F:INDEX,Malkari Index Basket · demo,fund,386683.21,,Investment account A,2026-11-30
+P-4,F:QUALITY,Meridian Quality ETF · demo,etf,236306.41,,Investment account B,2026-11-30
+P-5,NSE:HDFCBANK,HDFC Bank,stock,171859.2,Financials,Investment account A,2026-11-30
+P-6,NSE:RELIANCE,Reliance Industries,stock,128894.4,Energy,Investment account A,2026-11-30
+P-7,NSE:INFY,Infosys,stock,85929.6,Technology,Investment account A,2026-11-30
+P-8,CASH:INR,Cash balance,cash,193341.61,Cash,Investment account A,2026-11-30

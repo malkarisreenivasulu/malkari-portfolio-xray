@@ -1,0 +1,14 @@
+id,date,type,amount,description
+CF-001,2025-03-07,deposit,45000,Synthetic external deposit
+CF-002,2025-05-29,deposit,30000,Synthetic external deposit
+CF-003,2025-09-11,deposit,50000,Synthetic external deposit
+CF-004,2025-12-04,withdrawal,25000,Synthetic external withdrawal
+CF-005,2026-02-19,deposit,35000,Synthetic external deposit
+CF-006,2026-05-21,deposit,45000,Synthetic external deposit
+CF-007,2026-08-13,deposit,40000,Synthetic external deposit
+CF-008,2026-10-15,deposit,30000,Synthetic external deposit
+CF-009,2025-06-05,dividend,6500,"Recorded dividend, retained inside portfolio"
+CF-010,2025-09-25,fee,4200,"Recorded fee, already reflected in closing value"
+CF-011,2026-01-08,dividend,9000,"Recorded dividend, retained inside portfolio"
+CF-012,2026-06-25,fee,5100,"Recorded fee, already reflected in closing value"
+CF-013,2026-09-03,dividend,7500,"Recorded dividend, retained inside portfolio"

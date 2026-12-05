@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="See the portfolio beneath your portfolio. Local-first fund overlap, look-through exposure and explainable investment performance. Open source, no login."
+    />
+    <meta
+      property="og:title"
+      content="Malkari Portfolio X-Ray · Know what you really own."
+    />
+    <meta
+      property="og:image"
+      content="https://malkarisreenivasulu.github.io/malkari-portfolio-xray/shots/overview-light.png"
+    />
+    <title>Malkari Portfolio X-Ray · Know what you really own.</title>
+    <link rel="icon" href="./mark.svg" />
+    <link rel="stylesheet" href="./style.css?v=0.1.0" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a class="brand" href="#overview"
+        ><img src="./mark.svg" alt="" width="39" height="39" /><span
+          >malkari<strong>PORTFOLIO X-RAY</strong></span
+        ></a
+      >
+      <div class="sidebar-label">YOUR INVESTMENT LENS</div>
+      <nav id="navigation" aria-label="Portfolio views"></nav>
+      <div class="sidebar-callout">
+        <span>BEYOND THE FUND NAME</span>
+        <h3>Diversification<br />starts beneath<br />the surface.</h3>
+        <p>Follow every mapped rupee back to its source.</p>
+        <a href="./guide.html">How the calculations work</a>
+      </div>
+      <div class="sidebar-bottom">
+        <span class="local-mark">Browser-local processing</span>
+        <p>
+          No account. No broker connection.<br />No portfolio upload to a
+          server.
+        </p>
+        <div>
+          <a
+            href="https://github.com/malkarisreenivasulu/malkari-portfolio-xray"
+            >GitHub</a
+          ><a href="./guide.html">Documentation</a
+          ><button id="theme" aria-label="Switch color theme">◐</button>
+        </div>
+        <span class="version">v0.1.0 · MIT LICENSE</span>
+      </div>
+    </aside>
+    <div class="shell">
+      <header class="topbar">
+        <button id="mobile-menu" aria-label="Open navigation">☰</button>
+        <div class="breadcrumb">
+          Workspace <span>/</span> <strong id="breadcrumb">Overview</strong>
+        </div>
+        <div class="top-actions">
+          <a class="docs-link" href="./guide.html">Developer guide</a
+          ><button id="share-open" class="subtle">
+            Share<span class="desktop-label"> X-Ray</span></button
+          ><button id="import-open" class="primary">
+            Import<span class="desktop-label"> your data</span>
+          </button>
+        </div>
+      </header>
+      <div class="dataset-bar">
+        <div>
+          <span class="dataset-label">PORTFOLIO</span
+          ><label class="sr" for="scenario">Choose a demo portfolio</label
+          ><select id="scenario"></select
+          ><span id="data-badge" class="demo-badge">SYNTHETIC DEMO</span>
+        </div>
+        <span id="asof"></span>
+      </div>
+      <main id="app" tabindex="-1"></main>
+      <footer class="app-footer">
+        <span>Original open-source analytics by Sreenivasulu Malkari</span
+        ><span>Research support · No execution · No live market feed</span>
+      </footer>
+    </div>
+    <dialog id="import-dialog">
+      <form id="import-form">
+        <div class="dialog-head">
+          <div>
+            <span class="eyebrow">YOUR DATA STAYS HERE</span>
+            <h2>Bring your portfolio into focus.</h2>
+          </div>
+          <button
+            id="import-close"
+            type="button"
+            class="close"
+            aria-label="Close import"
+          >
+            ×
+          </button>
+        </div>
+        <p class="dialog-intro">
+          Use the documented CSV templates or import a version 1 JSON backup.
+          Parsing and calculations happen in this browser. No files are sent to
+          a server.
+        </p>
+        <label class="field"
+          >Portfolio name<input
+            id="import-name"
+            maxlength="120"
+            value="My portfolio"
+            required
+        /></label>
+        <div class="import-grid">
+          <label class="file-slot"
+            ><b>Positions <span>Required for CSV</span></b
+            ><small>One INR snapshot on a common date.</small
+            ><input
+              id="file-positions"
+              type="file"
+              accept=".csv,text/csv" /></label
+          ><label class="file-slot"
+            ><b>Fund holdings <span>Optional</span></b
+            ><small>Dated decimal weights; missing weights stay unknown.</small
+            ><input
+              id="file-fundHoldings"
+              type="file"
+              accept=".csv,text/csv" /></label
+          ><label class="file-slot"
+            ><b>Closing valuations <span>Optional</span></b
+            ><small>Value and optional benchmark index by date.</small
+            ><input
+              id="file-valuations"
+              type="file"
+              accept=".csv,text/csv" /></label
+          ><label class="file-slot"
+            ><b>Cash-flow ledger <span>Optional</span></b
+            ><small>Deposits, withdrawals, recorded fees and dividends.</small
+            ><input id="file-cashFlows" type="file" accept=".csv,text/csv"
+          /></label>
+        </div>
+        <details class="json-import">
+          <summary>Import a JSON backup instead</summary>
+          <input id="file-json" type="file" accept=".json,application/json" />
+        </details>
+        <p id="import-error" class="error" role="alert"></p>
+        <div class="dialog-foot">
+          <button id="sample-download" type="button" class="subtle">
+            Download sample bundle</button
+          ><button id="import-submit" type="submit" class="primary">
+            Analyze locally
+          </button>
+        </div>
+        <p class="fine-print">
+          INR, long-only snapshots. This release does not parse CAS PDFs or
+          native broker statements.
+          <a href="./guide.html#import">See the input contracts.</a>
+        </p>
+      </form>
+    </dialog>
+    <dialog id="share-dialog">
+      <div class="dialog-head">
+        <div>
+          <span class="eyebrow">A PERCENTAGE-ONLY PERSPECTIVE</span>
+          <h2>Share the insight. Keep the amounts.</h2>
+        </div>
+        <button id="share-close" class="close" aria-label="Close share card">
+          ×
+        </button>
+      </div>
+      <p class="dialog-intro">
+        The default card contains percentages and counts. It omits portfolio
+        name, account labels, issuer names and monetary amounts. Review any card
+        before sharing.
+      </p>
+      <canvas
+        id="share-canvas"
+        width="1200"
+        height="630"
+        role="img"
+        aria-label="Percentage-only portfolio X-Ray share card"
+      ></canvas
+      ><label class="share-option"
+        ><input id="share-sectors" type="checkbox" /> Include sector names and
+        allocation percentages</label
+      >
+      <div class="dialog-foot">
+        <span>Generated locally. No automatic posting.</span
+        ><button id="share-download" class="primary">Download PNG</button>
+      </div>
+    </dialog>
+    <dialog id="trace-dialog">
+      <div class="dialog-head">
+        <div>
+          <span class="eyebrow">FOLLOW THE EXPOSURE</span>
+          <h2 id="trace-title">Source breakdown</h2>
+        </div>
+        <button
+          id="trace-close"
+          class="close"
+          aria-label="Close source breakdown"
+        >
+          ×
+        </button>
+      </div>
+      <div id="trace-content"></div>
+    </dialog>
+    <div id="toast" role="status"></div>
+    <script src="./lib/malkari-portfolio.browser.js?v=0.1.0"></script>
+    <script type="module" src="./app.js?v=0.1.0"></script>
+  </body>
+</html>

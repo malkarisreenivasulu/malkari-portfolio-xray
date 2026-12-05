@@ -1,0 +1,53 @@
+{
+  "name": "malkari-portfolio-xray",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Local-first portfolio look-through, overlap and explainable performance analytics",
+  "license": "MIT",
+  "author": "Sreenivasulu Malkari",
+  "main": "dist/malkari-portfolio.cjs",
+  "module": "dist/malkari-portfolio.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/malkari-portfolio.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/malkari-portfolio.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/malkarisreenivasulu/malkari-portfolio-xray.git"
+  },
+  "homepage": "https://malkarisreenivasulu.github.io/malkari-portfolio-xray/",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "site": "node scripts/site.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/test.mjs",
+    "test:browser": "node scripts/browser.mjs",
+    "test:package": "node scripts/package-smoke.mjs",
+    "scan": "node scripts/scan.mjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "tsx": "4.23.15",
+    "esbuild": "0.28.2",
+    "playwright": "1.58.2",
+    "prettier": "3.8.1"
+  }
+}

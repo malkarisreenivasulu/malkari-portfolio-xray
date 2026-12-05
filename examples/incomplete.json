@@ -1,0 +1,2929 @@
+{
+  "version": 1,
+  "name": "The honest unknowns",
+  "currency": "INR",
+  "benchmarkLabel": "Illustrative market index",
+  "benchmarkKind": "price-only",
+  "synthetic": true,
+  "positions": [
+    {
+      "positionId": "P-1",
+      "instrumentId": "F:ATLAS",
+      "name": "Atlas Flexicap · demo",
+      "kind": "fund",
+      "value": 528467.05,
+      "asOf": "2026-11-30",
+      "account": "Investment account A"
+    },
+    {
+      "positionId": "P-2",
+      "instrumentId": "F:CEDAR",
+      "name": "Cedar Largecap · demo",
+      "kind": "fund",
+      "value": 440389.21,
+      "asOf": "2026-11-30",
+      "account": "Investment account B"
+    },
+    {
+      "positionId": "P-3",
+      "instrumentId": "F:INDEX",
+      "name": "Malkari Index Basket · demo",
+      "kind": "fund",
+      "value": 396350.29,
+      "asOf": "2026-11-30",
+      "account": "Investment account A"
+    },
+    {
+      "positionId": "P-4",
+      "instrumentId": "F:QUALITY",
+      "name": "Meridian Quality ETF · demo",
+      "kind": "etf",
+      "value": 242214.07,
+      "asOf": "2026-11-30",
+      "account": "Investment account B"
+    },
+    {
+      "positionId": "P-5",
+      "instrumentId": "NSE:HDFCBANK",
+      "name": "HDFC Bank",
+      "kind": "stock",
+      "value": 176155.68,
+      "asOf": "2026-11-30",
+      "sector": "Financials",
+      "account": "Investment account A"
+    },
+    {
+      "positionId": "P-6",
+      "instrumentId": "NSE:RELIANCE",
+      "name": "Reliance Industries",
+      "kind": "stock",
+      "value": 132116.76,
+      "asOf": "2026-11-30",
+      "sector": "Energy",
+      "account": "Investment account A"
+    },
+    {
+      "positionId": "P-7",
+      "instrumentId": "NSE:INFY",
+      "name": "Infosys",
+      "kind": "stock",
+      "value": 88077.84,
+      "asOf": "2026-11-30",
+      "sector": "Technology",
+      "account": "Investment account A"
+    },
+    {
+      "positionId": "P-8",
+      "instrumentId": "CASH:INR",
+      "name": "Cash balance",
+      "kind": "cash",
+      "value": 198175.15,
+      "asOf": "2026-11-30",
+      "sector": "Cash",
+      "account": "Investment account A"
+    }
+  ],
+  "fundHoldings": [
+    {
+      "fundId": "F:ATLAS",
+      "underlyingId": "NSE:HDFCBANK",
+      "name": "HDFC Bank",
+      "sector": "Financials",
+      "assetClass": "equity",
+      "weight": 0.18,
+      "asOf": "2026-11-15"
+    },
+    {
+      "fundId": "F:ATLAS",
+      "underlyingId": "NSE:ICICIBANK",
+      "name": "ICICI Bank",
+      "sector": "Financials",
+      "assetClass": "equity",
+      "weight": 0.14,
+      "asOf": "2026-11-15"
+    },
+    {
+      "fundId": "F:ATLAS",
+      "underlyingId": "NSE:RELIANCE",
+      "name": "Reliance Industries",
+      "sector": "Energy",
+      "assetClass": "equity",
+      "weight": 0.13,
+      "asOf": "2026-11-15"
+    },
+    {
+      "fundId": "F:ATLAS",
+      "underlyingId": "NSE:INFY",
+      "name": "Infosys",
+      "sector": "Technology",
+      "assetClass": "equity",
+      "weight": 0.1,
+      "asOf": "2026-11-15"
+    },
+    {
+      "fundId": "F:ATLAS",
+      "underlyingId": "NSE:TCS",
+      "name": "Tata Consultancy Services",
+      "sector": "Technology",
+      "assetClass": "equity",
+      "weight": 0.08,
+      "asOf": "2026-11-15"
+    },
+    {
+      "fundId": "F:ATLAS",
+      "underlyingId": "NSE:BHARTIARTL",
+      "name": "Bharti Airtel",
+      "sector": "Communication",
+      "assetClass": "equity",
+      "weight": 0.08,
+      "asOf": "2026-11-15"
+    },
+    {
+      "fundId": "F:ATLAS",
+      "underlyingId": "NSE:LT",
+      "name": "Larsen & Toubro",
+      "sector": "Industrials",
+      "assetClass": "equity",
+      "weight": 0.06,
+      "asOf": "2026-11-15"
+    },
+    {
+      "fundId": "F:ATLAS",
+      "underlyingId": "NSE:ITC",
+      "name": "ITC",
+      "sector": "Consumer staples",
+      "assetClass": "equity",
+      "weight": 0.05,
+      "asOf": "2026-11-15"
+    },
+    {
+      "fundId": "F:ATLAS",
+      "underlyingId": "CASH:INR",
+      "name": "Cash (INR)",
+      "sector": "Cash",
+      "assetClass": "cash",
+      "weight": 0.04,
+      "asOf": "2026-11-15"
+    },
+    {
+      "fundId": "F:CEDAR",
+      "underlyingId": "NSE:HDFCBANK",
+      "name": "HDFC Bank",
+      "sector": "Financials",
+      "assetClass": "equity",
+      "weight": 0.2,
+      "asOf": "2026-08-31"
+    },
+    {
+      "fundId": "F:CEDAR",
+      "underlyingId": "NSE:ICICIBANK",
+      "name": "ICICI Bank",
+      "sector": "Financials",
+      "assetClass": "equity",
+      "weight": 0.18,
+      "asOf": "2026-08-31"
+    },
+    {
+      "fundId": "F:CEDAR",
+      "underlyingId": "NSE:RELIANCE",
+      "name": "Reliance Industries",
+      "sector": "Energy",
+      "assetClass": "equity",
+      "weight": 0.16,
+      "asOf": "2026-08-31"
+    },
+    {
+      "fundId": "F:CEDAR",
+      "underlyingId": "NSE:TCS",
+      "name": "Tata Consultancy Services",
+      "sector": "Technology",
+      "assetClass": "equity",
+      "weight": 0.1,
+      "asOf": "2026-08-31"
+    },
+    {
+      "fundId": "F:CEDAR",
+      "underlyingId": "NSE:INFY",
+      "name": "Infosys",
+      "sector": "Technology",
+      "assetClass": "equity",
+      "weight": 0.08,
+      "asOf": "2026-08-31"
+    },
+    {
+      "fundId": "F:CEDAR",
+      "underlyingId": "NSE:LT",
+      "name": "Larsen & Toubro",
+      "sector": "Industrials",
+      "assetClass": "equity",
+      "weight": 0.06,
+      "asOf": "2026-08-31"
+    },
+    {
+      "fundId": "F:CEDAR",
+      "underlyingId": "NSE:ITC",
+      "name": "ITC",
+      "sector": "Consumer staples",
+      "assetClass": "equity",
+      "weight": 0.06,
+      "asOf": "2026-08-31"
+    },
+    {
+      "fundId": "F:CEDAR",
+      "underlyingId": "CASH:INR",
+      "name": "Cash (INR)",
+      "sector": "Cash",
+      "assetClass": "cash",
+      "weight": 0.04,
+      "asOf": "2026-08-31"
+    },
+    {
+      "fundId": "F:INDEX",
+      "underlyingId": "NSE:HDFCBANK",
+      "name": "HDFC Bank",
+      "sector": "Financials",
+      "assetClass": "equity",
+      "weight": 0.15,
+      "asOf": "2026-11-15"
+    },
+    {
+      "fundId": "F:INDEX",
+      "underlyingId": "NSE:RELIANCE",
+      "name": "Reliance Industries",
+      "sector": "Energy",
+      "assetClass": "equity",
+      "weight": 0.12,
+      "asOf": "2026-11-15"
+    },
+    {
+      "fundId": "F:INDEX",
+      "underlyingId": "NSE:ICICIBANK",
+      "name": "ICICI Bank",
+      "sector": "Financials",
+      "assetClass": "equity",
+      "weight": 0.1,
+      "asOf": "2026-11-15"
+    },
+    {
+      "fundId": "F:INDEX",
+      "underlyingId": "NSE:INFY",
+      "name": "Infosys",
+      "sector": "Technology",
+      "assetClass": "equity",
+      "weight": 0.08,
+      "asOf": "2026-11-15"
+    },
+    {
+      "fundId": "F:INDEX",
+      "underlyingId": "NSE:TCS",
+      "name": "Tata Consultancy Services",
+      "sector": "Technology",
+      "assetClass": "equity",
+      "weight": 0.07,
+      "asOf": "2026-11-15"
+    },
+    {
+      "fundId": "F:INDEX",
+      "underlyingId": "NSE:BHARTIARTL",
+      "name": "Bharti Airtel",
+      "sector": "Communication",
+      "assetClass": "equity",
+      "weight": 0.07,
+      "asOf": "2026-11-15"
+    },
+    {
+      "fundId": "F:INDEX",
+      "underlyingId": "NSE:LT",
+      "name": "Larsen & Toubro",
+      "sector": "Industrials",
+      "assetClass": "equity",
+      "weight": 0.06,
+      "asOf": "2026-11-15"
+    },
+    {
+      "fundId": "F:INDEX",
+      "underlyingId": "NSE:ITC",
+      "name": "ITC",
+      "sector": "Consumer staples",
+      "assetClass": "equity",
+      "weight": 0.05,
+      "asOf": "2026-11-15"
+    },
+    {
+      "fundId": "F:INDEX",
+      "underlyingId": "NSE:ASIANPAINT",
+      "name": "Asian Paints",
+      "sector": "Consumer discretionary",
+      "assetClass": "equity",
+      "weight": 0.05,
+      "asOf": "2026-11-15"
+    },
+    {
+      "fundId": "F:INDEX",
+      "underlyingId": "NSE:MARUTI",
+      "name": "Maruti Suzuki",
+      "sector": "Consumer discretionary",
+      "assetClass": "equity",
+      "weight": 0.04,
+      "asOf": "2026-11-15"
+    },
+    {
+      "fundId": "F:INDEX",
+      "underlyingId": "NSE:SUNPHARMA",
+      "name": "Sun Pharma",
+      "sector": "Healthcare",
+      "assetClass": "equity",
+      "weight": 0.03,
+      "asOf": "2026-11-15"
+    },
+    {
+      "fundId": "F:INDEX",
+      "underlyingId": "CASH:INR",
+      "name": "Cash (INR)",
+      "sector": "Cash",
+      "assetClass": "cash",
+      "weight": 0.04,
+      "asOf": "2026-11-15"
+    }
+  ],
+  "valuations": [
+    {
+      "date": "2025-01-02",
+      "value": 1600000,
+      "benchmarkIndex": 100
+    },
+    {
+      "date": "2025-01-03",
+      "value": 1603018.78,
+      "benchmarkIndex": 100.155985
+    },
+    {
+      "date": "2025-01-06",
+      "value": 1606168.55,
+      "benchmarkIndex": 100.316337
+    },
+    {
+      "date": "2025-01-07",
+      "value": 1609405.04,
+      "benchmarkIndex": 100.479235
+    },
+    {
+      "date": "2025-01-08",
+      "value": 1612685.37,
+      "benchmarkIndex": 100.642908
+    },
+    {
+      "date": "2025-01-09",
+      "value": 1615968.93,
+      "benchmarkIndex": 100.805666
+    },
+    {
+      "date": "2025-01-10",
+      "value": 1619218.23,
+      "benchmarkIndex": 100.96592
+    },
+    {
+      "date": "2025-01-13",
+      "value": 1622399.6,
+      "benchmarkIndex": 101.122213
+    },
+    {
+      "date": "2025-01-14",
+      "value": 1625483.87,
+      "benchmarkIndex": 101.27324
+    },
+    {
+      "date": "2025-01-15",
+      "value": 1628446.99,
+      "benchmarkIndex": 101.417871
+    },
+    {
+      "date": "2025-01-16",
+      "value": 1631270.47,
+      "benchmarkIndex": 101.555165
+    },
+    {
+      "date": "2025-01-17",
+      "value": 1633941.75,
+      "benchmarkIndex": 101.684392
+    },
+    {
+      "date": "2025-01-20",
+      "value": 1636454.38,
+      "benchmarkIndex": 101.805038
+    },
+    {
+      "date": "2025-01-21",
+      "value": 1638808.11,
+      "benchmarkIndex": 101.916815
+    },
+    {
+      "date": "2025-01-22",
+      "value": 1641008.84,
+      "benchmarkIndex": 102.019667
+    },
+    {
+      "date": "2025-01-23",
+      "value": 1643068.38,
+      "benchmarkIndex": 102.113766
+    },
+    {
+      "date": "2025-01-24",
+      "value": 1645004.13,
+      "benchmarkIndex": 102.199513
+    },
+    {
+      "date": "2025-01-27",
+      "value": 1646838.57,
+      "benchmarkIndex": 102.277523
+    },
+    {
+      "date": "2025-01-28",
+      "value": 1648598.7,
+      "benchmarkIndex": 102.348623
+    },
+    {
+      "date": "2025-01-29",
+      "value": 1650315.32,
+      "benchmarkIndex": 102.413825
+    },
+    {
+      "date": "2025-01-30",
+      "value": 1652022.3,
+      "benchmarkIndex": 102.474319
+    },
+    {
+      "date": "2025-01-31",
+      "value": 1653755.69,
+      "benchmarkIndex": 102.531442
+    },
+    {
+      "date": "2025-02-03",
+      "value": 1655552.84,
+      "benchmarkIndex": 102.586662
+    },
+    {
+      "date": "2025-02-04",
+      "value": 1657451.53,
+      "benchmarkIndex": 102.641545
+    },
+    {
+      "date": "2025-02-05",
+      "value": 1659488.99,
+      "benchmarkIndex": 102.697736
+    },
+    {
+      "date": "2025-02-06",
+      "value": 1661701.04,
+      "benchmarkIndex": 102.75692
+    },
+    {
+      "date": "2025-02-07",
+      "value": 1664121.21,
+      "benchmarkIndex": 102.820803
+    },
+    {
+      "date": "2025-02-10",
+      "value": 1666779.87,
+      "benchmarkIndex": 102.891077
+    },
+    {
+      "date": "2025-02-11",
+      "value": 1669703.5,
+      "benchmarkIndex": 102.969394
+    },
+    {
+      "date": "2025-02-12",
+      "value": 1672914,
+      "benchmarkIndex": 103.057334
+    },
+    {
+      "date": "2025-02-13",
+      "value": 1676428.02,
+      "benchmarkIndex": 103.156385
+    },
+    {
+      "date": "2025-02-14",
+      "value": 1680256.51,
+      "benchmarkIndex": 103.26791
+    },
+    {
+      "date": "2025-02-17",
+      "value": 1684404.28,
+      "benchmarkIndex": 103.393129
+    },
+    {
+      "date": "2025-02-18",
+      "value": 1688869.67,
+      "benchmarkIndex": 103.533097
+    },
+    {
+      "date": "2025-02-19",
+      "value": 1693644.4,
+      "benchmarkIndex": 103.688681
+    },
+    {
+      "date": "2025-02-20",
+      "value": 1698713.47,
+      "benchmarkIndex": 103.86055
+    },
+    {
+      "date": "2025-02-21",
+      "value": 1704055.22,
+      "benchmarkIndex": 104.049154
+    },
+    {
+      "date": "2025-02-24",
+      "value": 1709641.53,
+      "benchmarkIndex": 104.25472
+    },
+    {
+      "date": "2025-02-25",
+      "value": 1715438.06,
+      "benchmarkIndex": 104.477241
+    },
+    {
+      "date": "2025-02-26",
+      "value": 1721404.76,
+      "benchmarkIndex": 104.716469
+    },
+    {
+      "date": "2025-02-27",
+      "value": 1727496.36,
+      "benchmarkIndex": 104.97192
+    },
+    {
+      "date": "2025-02-28",
+      "value": 1733663.04,
+      "benchmarkIndex": 105.24287
+    },
+    {
+      "date": "2025-03-03",
+      "value": 1739851.22,
+      "benchmarkIndex": 105.528364
+    },
+    {
+      "date": "2025-03-04",
+      "value": 1746004.46,
+      "benchmarkIndex": 105.827221
+    },
+    {
+      "date": "2025-03-05",
+      "value": 1752064.33,
+      "benchmarkIndex": 106.13805
+    },
+    {
+      "date": "2025-03-06",
+      "value": 1757971.53,
+      "benchmarkIndex": 106.45926
+    },
+    {
+      "date": "2025-03-07",
+      "value": 1808666.94,
+      "benchmarkIndex": 106.789082
+    },
+    {
+      "date": "2025-03-10",
+      "value": 1814231.13,
+      "benchmarkIndex": 107.125589
+    },
+    {
+      "date": "2025-03-11",
+      "value": 1819461.9,
+      "benchmarkIndex": 107.466719
+    },
+    {
+      "date": "2025-03-12",
+      "value": 1824305.93,
+      "benchmarkIndex": 107.810302
+    },
+    {
+      "date": "2025-03-13",
+      "value": 1828714.54,
+      "benchmarkIndex": 108.154088
+    },
+    {
+      "date": "2025-03-14",
+      "value": 1832644.67,
+      "benchmarkIndex": 108.495776
+    },
+    {
+      "date": "2025-03-17",
+      "value": 1836059.78,
+      "benchmarkIndex": 108.83305
+    },
+    {
+      "date": "2025-03-18",
+      "value": 1838930.6,
+      "benchmarkIndex": 109.163609
+    },
+    {
+      "date": "2025-03-19",
+      "value": 1841235.71,
+      "benchmarkIndex": 109.485198
+    },
+    {
+      "date": "2025-03-20",
+      "value": 1842962.04,
+      "benchmarkIndex": 109.795647
+    },
+    {
+      "date": "2025-03-21",
+      "value": 1844105.07,
+      "benchmarkIndex": 110.092896
+    },
+    {
+      "date": "2025-03-24",
+      "value": 1844668.91,
+      "benchmarkIndex": 110.375035
+    },
+    {
+      "date": "2025-03-25",
+      "value": 1844666.18,
+      "benchmarkIndex": 110.640324
+    },
+    {
+      "date": "2025-03-26",
+      "value": 1844117.67,
+      "benchmarkIndex": 110.887227
+    },
+    {
+      "date": "2025-03-27",
+      "value": 1843051.88,
+      "benchmarkIndex": 111.114431
+    },
+    {
+      "date": "2025-03-28",
+      "value": 1841504.3,
+      "benchmarkIndex": 111.32087
+    },
+    {
+      "date": "2025-03-31",
+      "value": 1839516.66,
+      "benchmarkIndex": 111.505736
+    },
+    {
+      "date": "2025-04-01",
+      "value": 1837135.94,
+      "benchmarkIndex": 111.668497
+    },
+    {
+      "date": "2025-04-02",
+      "value": 1834413.35,
+      "benchmarkIndex": 111.808898
+    },
+    {
+      "date": "2025-04-03",
+      "value": 1831403.25,
+      "benchmarkIndex": 111.926967
+    },
+    {
+      "date": "2025-04-04",
+      "value": 1828161.96,
+      "benchmarkIndex": 112.023013
+    },
+    {
+      "date": "2025-04-07",
+      "value": 1824746.64,
+      "benchmarkIndex": 112.097612
+    },
+    {
+      "date": "2025-04-08",
+      "value": 1821214.13,
+      "benchmarkIndex": 112.151604
+    },
+    {
+      "date": "2025-04-09",
+      "value": 1817619.82,
+      "benchmarkIndex": 112.186069
+    },
+    {
+      "date": "2025-04-10",
+      "value": 1814016.62,
+      "benchmarkIndex": 112.202309
+    },
+    {
+      "date": "2025-04-11",
+      "value": 1810453.99,
+      "benchmarkIndex": 112.201825
+    },
+    {
+      "date": "2025-04-14",
+      "value": 1806977.08,
+      "benchmarkIndex": 112.186287
+    },
+    {
+      "date": "2025-04-15",
+      "value": 1803625.95,
+      "benchmarkIndex": 112.157503
+    },
+    {
+      "date": "2025-04-16",
+      "value": 1800434.95,
+      "benchmarkIndex": 112.117392
+    },
+    {
+      "date": "2025-04-17",
+      "value": 1797432.23,
+      "benchmarkIndex": 112.067945
+    },
+    {
+      "date": "2025-04-18",
+      "value": 1794639.32,
+      "benchmarkIndex": 112.011194
+    },
+    {
+      "date": "2025-04-21",
+      "value": 1792070.96,
+      "benchmarkIndex": 111.949176
+    },
+    {
+      "date": "2025-04-22",
+      "value": 1789734.96,
+      "benchmarkIndex": 111.883901
+    },
+    {
+      "date": "2025-04-23",
+      "value": 1787632.27,
+      "benchmarkIndex": 111.817317
+    },
+    {
+      "date": "2025-04-24",
+      "value": 1785757.13,
+      "benchmarkIndex": 111.751282
+    },
+    {
+      "date": "2025-04-25",
+      "value": 1784097.4,
+      "benchmarkIndex": 111.687531
+    },
+    {
+      "date": "2025-04-28",
+      "value": 1782634.99,
+      "benchmarkIndex": 111.627653
+    },
+    {
+      "date": "2025-04-29",
+      "value": 1781346.39,
+      "benchmarkIndex": 111.573061
+    },
+    {
+      "date": "2025-04-30",
+      "value": 1780203.33,
+      "benchmarkIndex": 111.524979
+    },
+    {
+      "date": "2025-05-01",
+      "value": 1779173.53,
+      "benchmarkIndex": 111.484416
+    },
+    {
+      "date": "2025-05-02",
+      "value": 1778221.54,
+      "benchmarkIndex": 111.452159
+    },
+    {
+      "date": "2025-05-05",
+      "value": 1777309.62,
+      "benchmarkIndex": 111.428756
+    },
+    {
+      "date": "2025-05-06",
+      "value": 1776398.73,
+      "benchmarkIndex": 111.414511
+    },
+    {
+      "date": "2025-05-07",
+      "value": 1775449.47,
+      "benchmarkIndex": 111.409483
+    },
+    {
+      "date": "2025-05-08",
+      "value": 1774423.12,
+      "benchmarkIndex": 111.413482
+    },
+    {
+      "date": "2025-05-09",
+      "value": 1773282.61,
+      "benchmarkIndex": 111.426078
+    },
+    {
+      "date": "2025-05-12",
+      "value": 1771993.54,
+      "benchmarkIndex": 111.446604
+    },
+    {
+      "date": "2025-05-13",
+      "value": 1770525.03,
+      "benchmarkIndex": 111.474169
+    },
+    {
+      "date": "2025-05-14",
+      "value": 1768850.61,
+      "benchmarkIndex": 111.507675
+    },
+    {
+      "date": "2025-05-15",
+      "value": 1766948.97,
+      "benchmarkIndex": 111.545831
+    },
+    {
+      "date": "2025-05-16",
+      "value": 1764804.6,
+      "benchmarkIndex": 111.58718
+    },
+    {
+      "date": "2025-05-19",
+      "value": 1762408.28,
+      "benchmarkIndex": 111.630117
+    },
+    {
+      "date": "2025-05-20",
+      "value": 1759757.49,
+      "benchmarkIndex": 111.672919
+    },
+    {
+      "date": "2025-05-21",
+      "value": 1756856.61,
+      "benchmarkIndex": 111.713772
+    },
+    {
+      "date": "2025-05-22",
+      "value": 1753716.96,
+      "benchmarkIndex": 111.750805
+    },
+    {
+      "date": "2025-05-23",
+      "value": 1750356.73,
+      "benchmarkIndex": 111.782118
+    },
+    {
+      "date": "2025-05-26",
+      "value": 1746800.7,
+      "benchmarkIndex": 111.805819
+    },
+    {
+      "date": "2025-05-27",
+      "value": 1743079.86,
+      "benchmarkIndex": 111.820052
+    },
+    {
+      "date": "2025-05-28",
+      "value": 1739230.82,
+      "benchmarkIndex": 111.823037
+    },
+    {
+      "date": "2025-05-29",
+      "value": 1765295.19,
+      "benchmarkIndex": 111.813096
+    },
+    {
+      "date": "2025-05-30",
+      "value": 1761250.04,
+      "benchmarkIndex": 111.788688
+    },
+    {
+      "date": "2025-06-02",
+      "value": 1757213.42,
+      "benchmarkIndex": 111.748439
+    },
+    {
+      "date": "2025-06-03",
+      "value": 1753237.83,
+      "benchmarkIndex": 111.691162
+    },
+    {
+      "date": "2025-06-04",
+      "value": 1749377.24,
+      "benchmarkIndex": 111.615891
+    },
+    {
+      "date": "2025-06-05",
+      "value": 1752186.17,
+      "benchmarkIndex": 111.521893
+    },
+    {
+      "date": "2025-06-06",
+      "value": 1748705.7,
+      "benchmarkIndex": 111.408685
+    },
+    {
+      "date": "2025-06-09",
+      "value": 1745502.32,
+      "benchmarkIndex": 111.276051
+    },
+    {
+      "date": "2025-06-10",
+      "value": 1742626.39,
+      "benchmarkIndex": 111.124045
+    },
+    {
+      "date": "2025-06-11",
+      "value": 1740124.98,
+      "benchmarkIndex": 110.952994
+    },
+    {
+      "date": "2025-06-12",
+      "value": 1738041.09,
+      "benchmarkIndex": 110.763496
+    },
+    {
+      "date": "2025-06-13",
+      "value": 1736412.9,
+      "benchmarkIndex": 110.556416
+    },
+    {
+      "date": "2025-06-16",
+      "value": 1735273.16,
+      "benchmarkIndex": 110.33287
+    },
+    {
+      "date": "2025-06-17",
+      "value": 1734648.63,
+      "benchmarkIndex": 110.094212
+    },
+    {
+      "date": "2025-06-18",
+      "value": 1734559.67,
+      "benchmarkIndex": 109.842016
+    },
+    {
+      "date": "2025-06-19",
+      "value": 1735019.84,
+      "benchmarkIndex": 109.578048
+    },
+    {
+      "date": "2025-06-20",
+      "value": 1736035.77,
+      "benchmarkIndex": 109.304243
+    },
+    {
+      "date": "2025-06-23",
+      "value": 1737606.96,
+      "benchmarkIndex": 109.022677
+    },
+    {
+      "date": "2025-06-24",
+      "value": 1739725.82,
+      "benchmarkIndex": 108.735534
+    },
+    {
+      "date": "2025-06-25",
+      "value": 1742377.77,
+      "benchmarkIndex": 108.445076
+    },
+    {
+      "date": "2025-06-26",
+      "value": 1745541.44,
+      "benchmarkIndex": 108.153608
+    },
+    {
+      "date": "2025-06-27",
+      "value": 1749188.98,
+      "benchmarkIndex": 107.863447
+    },
+    {
+      "date": "2025-06-30",
+      "value": 1753286.54,
+      "benchmarkIndex": 107.576889
+    },
+    {
+      "date": "2025-07-01",
+      "value": 1757794.73,
+      "benchmarkIndex": 107.296179
+    },
+    {
+      "date": "2025-07-02",
+      "value": 1762669.29,
+      "benchmarkIndex": 107.023478
+    },
+    {
+      "date": "2025-07-03",
+      "value": 1767861.8,
+      "benchmarkIndex": 106.760837
+    },
+    {
+      "date": "2025-07-04",
+      "value": 1773320.48,
+      "benchmarkIndex": 106.510168
+    },
+    {
+      "date": "2025-07-07",
+      "value": 1778991.06,
+      "benchmarkIndex": 106.273226
+    },
+    {
+      "date": "2025-07-08",
+      "value": 1784817.71,
+      "benchmarkIndex": 106.051581
+    },
+    {
+      "date": "2025-07-09",
+      "value": 1790744.03,
+      "benchmarkIndex": 105.846606
+    },
+    {
+      "date": "2025-07-10",
+      "value": 1796714.06,
+      "benchmarkIndex": 105.659457
+    },
+    {
+      "date": "2025-07-11",
+      "value": 1802673.27,
+      "benchmarkIndex": 105.491066
+    },
+    {
+      "date": "2025-07-14",
+      "value": 1808569.56,
+      "benchmarkIndex": 105.342127
+    },
+    {
+      "date": "2025-07-15",
+      "value": 1814354.26,
+      "benchmarkIndex": 105.213097
+    },
+    {
+      "date": "2025-07-16",
+      "value": 1819982.98,
+      "benchmarkIndex": 105.104187
+    },
+    {
+      "date": "2025-07-17",
+      "value": 1825416.48,
+      "benchmarkIndex": 105.015368
+    },
+    {
+      "date": "2025-07-18",
+      "value": 1830621.34,
+      "benchmarkIndex": 104.946372
+    },
+    {
+      "date": "2025-07-21",
+      "value": 1835570.61,
+      "benchmarkIndex": 104.896702
+    },
+    {
+      "date": "2025-07-22",
+      "value": 1840244.2,
+      "benchmarkIndex": 104.865639
+    },
+    {
+      "date": "2025-07-23",
+      "value": 1844629.23,
+      "benchmarkIndex": 104.852258
+    },
+    {
+      "date": "2025-07-24",
+      "value": 1848720.15,
+      "benchmarkIndex": 104.855441
+    },
+    {
+      "date": "2025-07-25",
+      "value": 1852518.69,
+      "benchmarkIndex": 104.873899
+    },
+    {
+      "date": "2025-07-28",
+      "value": 1856033.69,
+      "benchmarkIndex": 104.90619
+    },
+    {
+      "date": "2025-07-29",
+      "value": 1859280.72,
+      "benchmarkIndex": 104.95074
+    },
+    {
+      "date": "2025-07-30",
+      "value": 1862281.55,
+      "benchmarkIndex": 105.005874
+    },
+    {
+      "date": "2025-07-31",
+      "value": 1865063.53,
+      "benchmarkIndex": 105.069836
+    },
+    {
+      "date": "2025-08-01",
+      "value": 1867658.75,
+      "benchmarkIndex": 105.140823
+    },
+    {
+      "date": "2025-08-04",
+      "value": 1870103.22,
+      "benchmarkIndex": 105.217007
+    },
+    {
+      "date": "2025-08-05",
+      "value": 1872435.83,
+      "benchmarkIndex": 105.29657
+    },
+    {
+      "date": "2025-08-06",
+      "value": 1874697.4,
+      "benchmarkIndex": 105.377732
+    },
+    {
+      "date": "2025-08-07",
+      "value": 1876929.56,
+      "benchmarkIndex": 105.458777
+    },
+    {
+      "date": "2025-08-08",
+      "value": 1879173.71,
+      "benchmarkIndex": 105.538085
+    },
+    {
+      "date": "2025-08-11",
+      "value": 1881469.96,
+      "benchmarkIndex": 105.614158
+    },
+    {
+      "date": "2025-08-12",
+      "value": 1883856.12,
+      "benchmarkIndex": 105.685645
+    },
+    {
+      "date": "2025-08-13",
+      "value": 1886366.7,
+      "benchmarkIndex": 105.751364
+    },
+    {
+      "date": "2025-08-14",
+      "value": 1889032.06,
+      "benchmarkIndex": 105.810325
+    },
+    {
+      "date": "2025-08-15",
+      "value": 1891877.61,
+      "benchmarkIndex": 105.861742
+    },
+    {
+      "date": "2025-08-18",
+      "value": 1894923.06,
+      "benchmarkIndex": 105.905053
+    },
+    {
+      "date": "2025-08-19",
+      "value": 1898181.91,
+      "benchmarkIndex": 105.939926
+    },
+    {
+      "date": "2025-08-20",
+      "value": 1901660.92,
+      "benchmarkIndex": 105.966266
+    },
+    {
+      "date": "2025-08-21",
+      "value": 1905359.85,
+      "benchmarkIndex": 105.984217
+    },
+    {
+      "date": "2025-08-22",
+      "value": 1909271.22,
+      "benchmarkIndex": 105.994159
+    },
+    {
+      "date": "2025-08-25",
+      "value": 1913380.3,
+      "benchmarkIndex": 105.996704
+    },
+    {
+      "date": "2025-08-26",
+      "value": 1917665.2,
+      "benchmarkIndex": 105.992683
+    },
+    {
+      "date": "2025-08-27",
+      "value": 1922097.14,
+      "benchmarkIndex": 105.983133
+    },
+    {
+      "date": "2025-08-28",
+      "value": 1926640.79,
+      "benchmarkIndex": 105.96928
+    },
+    {
+      "date": "2025-08-29",
+      "value": 1931254.87,
+      "benchmarkIndex": 105.952518
+    },
+    {
+      "date": "2025-09-01",
+      "value": 1935892.77,
+      "benchmarkIndex": 105.934386
+    },
+    {
+      "date": "2025-09-02",
+      "value": 1940503.38,
+      "benchmarkIndex": 105.916543
+    },
+    {
+      "date": "2025-09-03",
+      "value": 1945032.01,
+      "benchmarkIndex": 105.900737
+    },
+    {
+      "date": "2025-09-04",
+      "value": 1949421.37,
+      "benchmarkIndex": 105.888781
+    },
+    {
+      "date": "2025-09-05",
+      "value": 1953612.7,
+      "benchmarkIndex": 105.882522
+    },
+    {
+      "date": "2025-09-08",
+      "value": 1957546.94,
+      "benchmarkIndex": 105.883808
+    },
+    {
+      "date": "2025-09-09",
+      "value": 1961165.93,
+      "benchmarkIndex": 105.894464
+    },
+    {
+      "date": "2025-09-10",
+      "value": 1964413.62,
+      "benchmarkIndex": 105.916258
+    },
+    {
+      "date": "2025-09-12",
+      "value": 2019648.56,
+      "benchmarkIndex": 105.999889
+    },
+    {
+      "date": "2025-09-15",
+      "value": 2021531.88,
+      "benchmarkIndex": 106.064742
+    },
+    {
+      "date": "2025-09-16",
+      "value": 2022850.34,
+      "benchmarkIndex": 106.146716
+    },
+    {
+      "date": "2025-09-17",
+      "value": 2023574.63,
+      "benchmarkIndex": 106.246915
+    },
+    {
+      "date": "2025-09-18",
+      "value": 2023683.84,
+      "benchmarkIndex": 106.366245
+    },
+    {
+      "date": "2025-09-19",
+      "value": 2023165.95,
+      "benchmarkIndex": 106.5054
+    },
+    {
+      "date": "2025-09-22",
+      "value": 2022018.25,
+      "benchmarkIndex": 106.66485
+    },
+    {
+      "date": "2025-09-23",
+      "value": 2020247.45,
+      "benchmarkIndex": 106.844829
+    },
+    {
+      "date": "2025-09-24",
+      "value": 2017869.65,
+      "benchmarkIndex": 107.045328
+    },
+    {
+      "date": "2025-09-25",
+      "value": 2010710.03,
+      "benchmarkIndex": 107.266094
+    },
+    {
+      "date": "2025-09-26",
+      "value": 2007209.75,
+      "benchmarkIndex": 107.506628
+    },
+    {
+      "date": "2025-09-29",
+      "value": 2003204.33,
+      "benchmarkIndex": 107.766187
+    },
+    {
+      "date": "2025-09-30",
+      "value": 1998742.61,
+      "benchmarkIndex": 108.043791
+    },
+    {
+      "date": "2025-10-01",
+      "value": 1993879.6,
+      "benchmarkIndex": 108.338233
+    },
+    {
+      "date": "2025-10-02",
+      "value": 1988675.35,
+      "benchmarkIndex": 108.648087
+    },
+    {
+      "date": "2025-10-03",
+      "value": 1983193.81,
+      "benchmarkIndex": 108.971732
+    },
+    {
+      "date": "2025-10-06",
+      "value": 1977501.59,
+      "benchmarkIndex": 109.307362
+    },
+    {
+      "date": "2025-10-07",
+      "value": 1971666.67,
+      "benchmarkIndex": 109.653011
+    },
+    {
+      "date": "2025-10-08",
+      "value": 1965757.19,
+      "benchmarkIndex": 110.00658
+    },
+    {
+      "date": "2025-10-09",
+      "value": 1959840.17,
+      "benchmarkIndex": 110.365858
+    },
+    {
+      "date": "2025-10-10",
+      "value": 1951824.55,
+      "benchmarkIndex": 110.728556
+    },
+    {
+      "date": "2025-10-13",
+      "value": 1943942.7,
+      "benchmarkIndex": 111.092332
+    },
+    {
+      "date": "2025-10-14",
+      "value": 1936251.12,
+      "benchmarkIndex": 111.45483
+    },
+    {
+      "date": "2025-10-15",
+      "value": 1928800.85,
+      "benchmarkIndex": 111.813706
+    },
+    {
+      "date": "2025-10-16",
+      "value": 1921636.72,
+      "benchmarkIndex": 112.166665
+    },
+    {
+      "date": "2025-10-17",
+      "value": 1914796.79,
+      "benchmarkIndex": 112.511496
+    },
+    {
+      "date": "2025-10-20",
+      "value": 1908311.89,
+      "benchmarkIndex": 112.846097
+    },
+    {
+      "date": "2025-10-21",
+      "value": 1902205.31,
+      "benchmarkIndex": 113.168515
+    },
+    {
+      "date": "2025-10-22",
+      "value": 1896492.68,
+      "benchmarkIndex": 113.476969
+    },
+    {
+      "date": "2025-10-23",
+      "value": 1891181.92,
+      "benchmarkIndex": 113.769879
+    },
+    {
+      "date": "2025-10-24",
+      "value": 1886273.38,
+      "benchmarkIndex": 114.04589
+    },
+    {
+      "date": "2025-10-27",
+      "value": 1881760.07,
+      "benchmarkIndex": 114.303889
+    },
+    {
+      "date": "2025-10-28",
+      "value": 1877628.08,
+      "benchmarkIndex": 114.543025
+    },
+    {
+      "date": "2025-10-29",
+      "value": 1873857.06,
+      "benchmarkIndex": 114.762718
+    },
+    {
+      "date": "2025-10-30",
+      "value": 1870420.8,
+      "benchmarkIndex": 114.962667
+    },
+    {
+      "date": "2025-10-31",
+      "value": 1867288,
+      "benchmarkIndex": 115.142851
+    },
+    {
+      "date": "2025-11-03",
+      "value": 1864423.03,
+      "benchmarkIndex": 115.303526
+    },
+    {
+      "date": "2025-11-04",
+      "value": 1861786.8,
+      "benchmarkIndex": 115.445219
+    },
+    {
+      "date": "2025-11-05",
+      "value": 1859337.72,
+      "benchmarkIndex": 115.568716
+    },
+    {
+      "date": "2025-11-06",
+      "value": 1857032.68,
+      "benchmarkIndex": 115.675041
+    },
+    {
+      "date": "2025-11-07",
+      "value": 1854828.03,
+      "benchmarkIndex": 115.76544
+    },
+    {
+      "date": "2025-11-10",
+      "value": 1852680.67,
+      "benchmarkIndex": 115.841354
+    },
+    {
+      "date": "2025-11-11",
+      "value": 1850549.01,
+      "benchmarkIndex": 115.904391
+    },
+    {
+      "date": "2025-11-12",
+      "value": 1848393.96,
+      "benchmarkIndex": 115.956298
+    },
+    {
+      "date": "2025-11-13",
+      "value": 1846179.87,
+      "benchmarkIndex": 115.998924
+    },
+    {
+      "date": "2025-11-14",
+      "value": 1843875.42,
+      "benchmarkIndex": 116.034191
+    },
+    {
+      "date": "2025-11-17",
+      "value": 1841454.33,
+      "benchmarkIndex": 116.064058
+    },
+    {
+      "date": "2025-11-18",
+      "value": 1838896.04,
+      "benchmarkIndex": 116.090485
+    },
+    {
+      "date": "2025-11-19",
+      "value": 1836186.26,
+      "benchmarkIndex": 116.1154
+    },
+    {
+      "date": "2025-11-20",
+      "value": 1833317.29,
+      "benchmarkIndex": 116.140665
+    },
+    {
+      "date": "2025-11-21",
+      "value": 1830288.34,
+      "benchmarkIndex": 116.168044
+    },
+    {
+      "date": "2025-11-24",
+      "value": 1827105.5,
+      "benchmarkIndex": 116.199175
+    },
+    {
+      "date": "2025-11-25",
+      "value": 1823781.76,
+      "benchmarkIndex": 116.23554
+    },
+    {
+      "date": "2025-11-26",
+      "value": 1820336.67,
+      "benchmarkIndex": 116.278439
+    },
+    {
+      "date": "2025-11-27",
+      "value": 1816796.02,
+      "benchmarkIndex": 116.328973
+    },
+    {
+      "date": "2025-11-28",
+      "value": 1813191.26,
+      "benchmarkIndex": 116.388023
+    },
+    {
+      "date": "2025-12-01",
+      "value": 1809558.87,
+      "benchmarkIndex": 116.45623
+    },
+    {
+      "date": "2025-12-02",
+      "value": 1805939.58,
+      "benchmarkIndex": 116.533994
+    },
+    {
+      "date": "2025-12-03",
+      "value": 1802377.49,
+      "benchmarkIndex": 116.621456
+    },
+    {
+      "date": "2025-12-04",
+      "value": 1773919.22,
+      "benchmarkIndex": 116.7185
+    },
+    {
+      "date": "2025-12-05",
+      "value": 1770658.8,
+      "benchmarkIndex": 116.824753
+    },
+    {
+      "date": "2025-12-08",
+      "value": 1767596.13,
+      "benchmarkIndex": 116.939586
+    },
+    {
+      "date": "2025-12-09",
+      "value": 1764778.69,
+      "benchmarkIndex": 117.062125
+    },
+    {
+      "date": "2025-12-10",
+      "value": 1762252.51,
+      "benchmarkIndex": 117.191261
+    },
+    {
+      "date": "2025-12-11",
+      "value": 1760061.28,
+      "benchmarkIndex": 117.325666
+    },
+    {
+      "date": "2025-12-12",
+      "value": 1758245.45,
+      "benchmarkIndex": 117.463812
+    },
+    {
+      "date": "2025-12-15",
+      "value": 1756841.41,
+      "benchmarkIndex": 117.603994
+    },
+    {
+      "date": "2025-12-16",
+      "value": 1755880.79,
+      "benchmarkIndex": 117.744355
+    },
+    {
+      "date": "2025-12-17",
+      "value": 1755389.78,
+      "benchmarkIndex": 117.882912
+    },
+    {
+      "date": "2025-12-18",
+      "value": 1755388.59,
+      "benchmarkIndex": 118.017594
+    },
+    {
+      "date": "2025-12-19",
+      "value": 1755890.98,
+      "benchmarkIndex": 118.146265
+    },
+    {
+      "date": "2025-12-22",
+      "value": 1756903.94,
+      "benchmarkIndex": 118.266766
+    },
+    {
+      "date": "2025-12-23",
+      "value": 1758427.43,
+      "benchmarkIndex": 118.376948
+    },
+    {
+      "date": "2025-12-24",
+      "value": 1760454.29,
+      "benchmarkIndex": 118.474707
+    },
+    {
+      "date": "2025-12-25",
+      "value": 1764906.66,
+      "benchmarkIndex": 118.558022
+    },
+    {
+      "date": "2025-12-26",
+      "value": 1769834.83,
+      "benchmarkIndex": 118.624988
+    },
+    {
+      "date": "2025-12-29",
+      "value": 1775212.09,
+      "benchmarkIndex": 118.673851
+    },
+    {
+      "date": "2025-12-30",
+      "value": 1781005.05,
+      "benchmarkIndex": 118.70304
+    },
+    {
+      "date": "2025-12-31",
+      "value": 1787174.14,
+      "benchmarkIndex": 118.711195
+    },
+    {
+      "date": "2026-01-01",
+      "value": 1793674.09,
+      "benchmarkIndex": 118.697192
+    },
+    {
+      "date": "2026-01-02",
+      "value": 1800454.56,
+      "benchmarkIndex": 118.660167
+    },
+    {
+      "date": "2026-01-05",
+      "value": 1807460.94,
+      "benchmarkIndex": 118.599533
+    },
+    {
+      "date": "2026-01-06",
+      "value": 1814635.12,
+      "benchmarkIndex": 118.514993
+    },
+    {
+      "date": "2026-01-07",
+      "value": 1821916.5,
+      "benchmarkIndex": 118.406546
+    },
+    {
+      "date": "2026-01-08",
+      "value": 1838242.88,
+      "benchmarkIndex": 118.274493
+    },
+    {
+      "date": "2026-01-09",
+      "value": 1845587.58,
+      "benchmarkIndex": 118.119432
+    },
+    {
+      "date": "2026-01-12",
+      "value": 1852852.18,
+      "benchmarkIndex": 117.942252
+    },
+    {
+      "date": "2026-01-13",
+      "value": 1859976,
+      "benchmarkIndex": 117.74412
+    },
+    {
+      "date": "2026-01-14",
+      "value": 1866901.16,
+      "benchmarkIndex": 117.526463
+    },
+    {
+      "date": "2026-01-15",
+      "value": 1873573.63,
+      "benchmarkIndex": 117.290949
+    },
+    {
+      "date": "2026-01-16",
+      "value": 1879944.21,
+      "benchmarkIndex": 117.039456
+    },
+    {
+      "date": "2026-01-19",
+      "value": 1885969.45,
+      "benchmarkIndex": 116.774052
+    },
+    {
+      "date": "2026-01-20",
+      "value": 1891612.41,
+      "benchmarkIndex": 116.496953
+    },
+    {
+      "date": "2026-01-21",
+      "value": 1896843.35,
+      "benchmarkIndex": 116.210499
+    },
+    {
+      "date": "2026-01-22",
+      "value": 1901640.21,
+      "benchmarkIndex": 115.917112
+    },
+    {
+      "date": "2026-01-23",
+      "value": 1905988.95,
+      "benchmarkIndex": 115.619265
+    },
+    {
+      "date": "2026-01-26",
+      "value": 1909883.69,
+      "benchmarkIndex": 115.319442
+    },
+    {
+      "date": "2026-01-27",
+      "value": 1913326.67,
+      "benchmarkIndex": 115.020108
+    },
+    {
+      "date": "2026-01-28",
+      "value": 1916328.04,
+      "benchmarkIndex": 114.723668
+    },
+    {
+      "date": "2026-01-29",
+      "value": 1918905.46,
+      "benchmarkIndex": 114.432439
+    },
+    {
+      "date": "2026-01-30",
+      "value": 1921083.53,
+      "benchmarkIndex": 114.14862
+    },
+    {
+      "date": "2026-02-02",
+      "value": 1922893.06,
+      "benchmarkIndex": 113.874259
+    },
+    {
+      "date": "2026-02-03",
+      "value": 1924370.21,
+      "benchmarkIndex": 113.611232
+    },
+    {
+      "date": "2026-02-04",
+      "value": 1925555.55,
+      "benchmarkIndex": 113.361218
+    },
+    {
+      "date": "2026-02-05",
+      "value": 1926492.98,
+      "benchmarkIndex": 113.125681
+    },
+    {
+      "date": "2026-02-06",
+      "value": 1927228.63,
+      "benchmarkIndex": 112.905854
+    },
+    {
+      "date": "2026-02-09",
+      "value": 1927809.73,
+      "benchmarkIndex": 112.702727
+    },
+    {
+      "date": "2026-02-10",
+      "value": 1928283.47,
+      "benchmarkIndex": 112.517038
+    },
+    {
+      "date": "2026-02-11",
+      "value": 1928695.84,
+      "benchmarkIndex": 112.349266
+    },
+    {
+      "date": "2026-02-12",
+      "value": 1929090.59,
+      "benchmarkIndex": 112.199635
+    },
+    {
+      "date": "2026-02-13",
+      "value": 1929508.21,
+      "benchmarkIndex": 112.068109
+    },
+    {
+      "date": "2026-02-16",
+      "value": 1929985.01,
+      "benchmarkIndex": 111.954402
+    },
+    {
+      "date": "2026-02-17",
+      "value": 1930552.27,
+      "benchmarkIndex": 111.857987
+    },
+    {
+      "date": "2026-02-18",
+      "value": 1931235.59,
+      "benchmarkIndex": 111.778104
+    },
+    {
+      "date": "2026-02-19",
+      "value": 1967054.24,
+      "benchmarkIndex": 111.71378
+    },
+    {
+      "date": "2026-02-20",
+      "value": 1968038.31,
+      "benchmarkIndex": 111.663844
+    },
+    {
+      "date": "2026-02-23",
+      "value": 1969178.62,
+      "benchmarkIndex": 111.626951
+    },
+    {
+      "date": "2026-02-24",
+      "value": 1970473.49,
+      "benchmarkIndex": 111.6016
+    },
+    {
+      "date": "2026-02-25",
+      "value": 1971913.99,
+      "benchmarkIndex": 111.586166
+    },
+    {
+      "date": "2026-02-26",
+      "value": 1973484,
+      "benchmarkIndex": 111.578924
+    },
+    {
+      "date": "2026-02-27",
+      "value": 1975160.58,
+      "benchmarkIndex": 111.578076
+    },
+    {
+      "date": "2026-03-02",
+      "value": 1976914.42,
+      "benchmarkIndex": 111.581788
+    },
+    {
+      "date": "2026-03-03",
+      "value": 1978710.38,
+      "benchmarkIndex": 111.588215
+    },
+    {
+      "date": "2026-03-04",
+      "value": 1980508.28,
+      "benchmarkIndex": 111.595534
+    },
+    {
+      "date": "2026-03-05",
+      "value": 1982263.7,
+      "benchmarkIndex": 111.601978
+    },
+    {
+      "date": "2026-03-06",
+      "value": 1983928.96,
+      "benchmarkIndex": 111.605865
+    },
+    {
+      "date": "2026-03-09",
+      "value": 1985454.15,
+      "benchmarkIndex": 111.605625
+    },
+    {
+      "date": "2026-03-10",
+      "value": 1986788.24,
+      "benchmarkIndex": 111.599832
+    },
+    {
+      "date": "2026-03-11",
+      "value": 1987880.26,
+      "benchmarkIndex": 111.587229
+    },
+    {
+      "date": "2026-03-12",
+      "value": 1988680.5,
+      "benchmarkIndex": 111.566748
+    },
+    {
+      "date": "2026-03-13",
+      "value": 1989141.64,
+      "benchmarkIndex": 111.537534
+    },
+    {
+      "date": "2026-03-16",
+      "value": 1989220,
+      "benchmarkIndex": 111.498957
+    },
+    {
+      "date": "2026-03-17",
+      "value": 1988876.57,
+      "benchmarkIndex": 111.45063
+    },
+    {
+      "date": "2026-03-18",
+      "value": 1988078.07,
+      "benchmarkIndex": 111.392413
+    },
+    {
+      "date": "2026-03-19",
+      "value": 1986797.81,
+      "benchmarkIndex": 111.324417
+    },
+    {
+      "date": "2026-03-20",
+      "value": 1985016.54,
+      "benchmarkIndex": 111.247009
+    },
+    {
+      "date": "2026-03-23",
+      "value": 1982722.98,
+      "benchmarkIndex": 111.1608
+    },
+    {
+      "date": "2026-03-24",
+      "value": 1979914.3,
+      "benchmarkIndex": 111.066642
+    },
+    {
+      "date": "2026-03-25",
+      "value": 1976596.35,
+      "benchmarkIndex": 110.965614
+    },
+    {
+      "date": "2026-03-26",
+      "value": 1972783.72,
+      "benchmarkIndex": 110.859001
+    },
+    {
+      "date": "2026-03-27",
+      "value": 1968499.58,
+      "benchmarkIndex": 110.748281
+    },
+    {
+      "date": "2026-03-30",
+      "value": 1963775.36,
+      "benchmarkIndex": 110.635094
+    },
+    {
+      "date": "2026-03-31",
+      "value": 1958650.22,
+      "benchmarkIndex": 110.521222
+    },
+    {
+      "date": "2026-04-01",
+      "value": 1953170.31,
+      "benchmarkIndex": 110.40856
+    },
+    {
+      "date": "2026-04-02",
+      "value": 1947388.03,
+      "benchmarkIndex": 110.299082
+    },
+    {
+      "date": "2026-04-03",
+      "value": 1941360.96,
+      "benchmarkIndex": 110.194816
+    },
+    {
+      "date": "2026-04-06",
+      "value": 1935150.86,
+      "benchmarkIndex": 110.097812
+    },
+    {
+      "date": "2026-04-07",
+      "value": 1928822.52,
+      "benchmarkIndex": 110.010106
+    },
+    {
+      "date": "2026-04-08",
+      "value": 1922442.57,
+      "benchmarkIndex": 109.933696
+    },
+    {
+      "date": "2026-04-09",
+      "value": 1916078.3,
+      "benchmarkIndex": 109.870506
+    },
+    {
+      "date": "2026-04-10",
+      "value": 1909796.51,
+      "benchmarkIndex": 109.822365
+    },
+    {
+      "date": "2026-04-13",
+      "value": 1903662.31,
+      "benchmarkIndex": 109.790971
+    },
+    {
+      "date": "2026-04-14",
+      "value": 1897738.11,
+      "benchmarkIndex": 109.777874
+    },
+    {
+      "date": "2026-04-15",
+      "value": 1892082.56,
+      "benchmarkIndex": 109.78445
+    },
+    {
+      "date": "2026-04-16",
+      "value": 1886749.67,
+      "benchmarkIndex": 109.811881
+    },
+    {
+      "date": "2026-04-17",
+      "value": 1881788.03,
+      "benchmarkIndex": 109.861138
+    },
+    {
+      "date": "2026-04-20",
+      "value": 1877240.09,
+      "benchmarkIndex": 109.932967
+    },
+    {
+      "date": "2026-04-21",
+      "value": 1873141.62,
+      "benchmarkIndex": 110.027877
+    },
+    {
+      "date": "2026-04-22",
+      "value": 1869521.27,
+      "benchmarkIndex": 110.14613
+    },
+    {
+      "date": "2026-04-23",
+      "value": 1866400.28,
+      "benchmarkIndex": 110.287739
+    },
+    {
+      "date": "2026-04-24",
+      "value": 1863792.29,
+      "benchmarkIndex": 110.452463
+    },
+    {
+      "date": "2026-04-27",
+      "value": 1861703.3,
+      "benchmarkIndex": 110.639808
+    },
+    {
+      "date": "2026-04-28",
+      "value": 1860131.74,
+      "benchmarkIndex": 110.849032
+    },
+    {
+      "date": "2026-04-29",
+      "value": 1859068.68,
+      "benchmarkIndex": 111.079154
+    },
+    {
+      "date": "2026-04-30",
+      "value": 1858498.17,
+      "benchmarkIndex": 111.32896
+    },
+    {
+      "date": "2026-05-01",
+      "value": 1858397.64,
+      "benchmarkIndex": 111.597023
+    },
+    {
+      "date": "2026-05-04",
+      "value": 1858738.44,
+      "benchmarkIndex": 111.881713
+    },
+    {
+      "date": "2026-05-05",
+      "value": 1859486.52,
+      "benchmarkIndex": 112.181223
+    },
+    {
+      "date": "2026-05-06",
+      "value": 1860603.11,
+      "benchmarkIndex": 112.493587
+    },
+    {
+      "date": "2026-05-07",
+      "value": 1862045.6,
+      "benchmarkIndex": 112.816706
+    },
+    {
+      "date": "2026-05-08",
+      "value": 1863768.36,
+      "benchmarkIndex": 113.148377
+    },
+    {
+      "date": "2026-05-11",
+      "value": 1865723.71,
+      "benchmarkIndex": 113.486321
+    },
+    {
+      "date": "2026-05-12",
+      "value": 1867862.94,
+      "benchmarkIndex": 113.828213
+    },
+    {
+      "date": "2026-05-13",
+      "value": 1870137.25,
+      "benchmarkIndex": 114.171716
+    },
+    {
+      "date": "2026-05-14",
+      "value": 1872498.84,
+      "benchmarkIndex": 114.514514
+    },
+    {
+      "date": "2026-05-15",
+      "value": 1874901.87,
+      "benchmarkIndex": 114.854342
+    },
+    {
+      "date": "2026-05-18",
+      "value": 1877303.45,
+      "benchmarkIndex": 115.189024
+    },
+    {
+      "date": "2026-05-19",
+      "value": 1879664.54,
+      "benchmarkIndex": 115.516499
+    },
+    {
+      "date": "2026-05-20",
+      "value": 1881950.81,
+      "benchmarkIndex": 115.834857
+    },
+    {
+      "date": "2026-05-21",
+      "value": 1929133.34,
+      "benchmarkIndex": 116.142365
+    },
+    {
+      "date": "2026-05-22",
+      "value": 1931238.39,
+      "benchmarkIndex": 116.43749
+    },
+    {
+      "date": "2026-05-25",
+      "value": 1933197.12,
+      "benchmarkIndex": 116.718928
+    },
+    {
+      "date": "2026-05-26",
+      "value": 1934999.89,
+      "benchmarkIndex": 116.985618
+    },
+    {
+      "date": "2026-05-27",
+      "value": 1936644.27,
+      "benchmarkIndex": 117.23676
+    },
+    {
+      "date": "2026-05-28",
+      "value": 1938135.1,
+      "benchmarkIndex": 117.471823
+    },
+    {
+      "date": "2026-05-29",
+      "value": 1939484.34,
+      "benchmarkIndex": 117.690552
+    },
+    {
+      "date": "2026-06-01",
+      "value": 1940710.75,
+      "benchmarkIndex": 117.892971
+    },
+    {
+      "date": "2026-06-02",
+      "value": 1941839.43,
+      "benchmarkIndex": 118.079376
+    },
+    {
+      "date": "2026-06-03",
+      "value": 1942901.22,
+      "benchmarkIndex": 118.250329
+    },
+    {
+      "date": "2026-06-04",
+      "value": 1943931.95,
+      "benchmarkIndex": 118.406644
+    },
+    {
+      "date": "2026-06-05",
+      "value": 1944971.62,
+      "benchmarkIndex": 118.54937
+    },
+    {
+      "date": "2026-06-08",
+      "value": 1946063.41,
+      "benchmarkIndex": 118.67977
+    },
+    {
+      "date": "2026-06-09",
+      "value": 1947252.74,
+      "benchmarkIndex": 118.799292
+    },
+    {
+      "date": "2026-06-10",
+      "value": 1948586.16,
+      "benchmarkIndex": 118.909547
+    },
+    {
+      "date": "2026-06-11",
+      "value": 1950110.34,
+      "benchmarkIndex": 119.012273
+    },
+    {
+      "date": "2026-06-12",
+      "value": 1951870.93,
+      "benchmarkIndex": 119.109307
+    },
+    {
+      "date": "2026-06-15",
+      "value": 1953911.59,
+      "benchmarkIndex": 119.202548
+    },
+    {
+      "date": "2026-06-16",
+      "value": 1956272.89,
+      "benchmarkIndex": 119.29392
+    },
+    {
+      "date": "2026-06-17",
+      "value": 1958991.45,
+      "benchmarkIndex": 119.385344
+    },
+    {
+      "date": "2026-06-18",
+      "value": 1962098.99,
+      "benchmarkIndex": 119.478697
+    },
+    {
+      "date": "2026-06-19",
+      "value": 1965621.58,
+      "benchmarkIndex": 119.575783
+    },
+    {
+      "date": "2026-06-22",
+      "value": 1969578.93,
+      "benchmarkIndex": 119.678297
+    },
+    {
+      "date": "2026-06-23",
+      "value": 1973983.85,
+      "benchmarkIndex": 119.787797
+    },
+    {
+      "date": "2026-06-24",
+      "value": 1978841.71,
+      "benchmarkIndex": 119.905678
+    },
+    {
+      "date": "2026-06-25",
+      "value": 1979050.19,
+      "benchmarkIndex": 120.033144
+    },
+    {
+      "date": "2026-06-26",
+      "value": 1984784.24,
+      "benchmarkIndex": 120.171186
+    },
+    {
+      "date": "2026-06-29",
+      "value": 1990939.26,
+      "benchmarkIndex": 120.320564
+    },
+    {
+      "date": "2026-06-30",
+      "value": 1997489.12,
+      "benchmarkIndex": 120.481792
+    },
+    {
+      "date": "2026-07-01",
+      "value": 2004399.97,
+      "benchmarkIndex": 120.655127
+    },
+    {
+      "date": "2026-07-02",
+      "value": 2011630.62,
+      "benchmarkIndex": 120.840557
+    },
+    {
+      "date": "2026-07-03",
+      "value": 2019133.04,
+      "benchmarkIndex": 121.037802
+    },
+    {
+      "date": "2026-07-06",
+      "value": 2026852.97,
+      "benchmarkIndex": 121.246312
+    },
+    {
+      "date": "2026-07-07",
+      "value": 2034730.73,
+      "benchmarkIndex": 121.46527
+    },
+    {
+      "date": "2026-07-08",
+      "value": 2042702.08,
+      "benchmarkIndex": 121.6936
+    },
+    {
+      "date": "2026-07-09",
+      "value": 2050699.25,
+      "benchmarkIndex": 121.929982
+    },
+    {
+      "date": "2026-07-10",
+      "value": 2058652.06,
+      "benchmarkIndex": 122.172864
+    },
+    {
+      "date": "2026-07-13",
+      "value": 2066489.07,
+      "benchmarkIndex": 122.420483
+    },
+    {
+      "date": "2026-07-14",
+      "value": 2074138.87,
+      "benchmarkIndex": 122.67089
+    },
+    {
+      "date": "2026-07-15",
+      "value": 2081531.35,
+      "benchmarkIndex": 122.921974
+    },
+    {
+      "date": "2026-07-16",
+      "value": 2088599.01,
+      "benchmarkIndex": 123.171493
+    },
+    {
+      "date": "2026-07-17",
+      "value": 2095278.21,
+      "benchmarkIndex": 123.417105
+    },
+    {
+      "date": "2026-07-20",
+      "value": 2101510.4,
+      "benchmarkIndex": 123.656404
+    },
+    {
+      "date": "2026-07-21",
+      "value": 2107243.27,
+      "benchmarkIndex": 123.886956
+    },
+    {
+      "date": "2026-07-22",
+      "value": 2112431.75,
+      "benchmarkIndex": 124.106334
+    },
+    {
+      "date": "2026-07-23",
+      "value": 2117038.88,
+      "benchmarkIndex": 124.312162
+    },
+    {
+      "date": "2026-07-24",
+      "value": 2121036.55,
+      "benchmarkIndex": 124.502146
+    },
+    {
+      "date": "2026-07-27",
+      "value": 2124406.02,
+      "benchmarkIndex": 124.674117
+    },
+    {
+      "date": "2026-07-28",
+      "value": 2127138.17,
+      "benchmarkIndex": 124.826066
+    },
+    {
+      "date": "2026-07-29",
+      "value": 2129233.69,
+      "benchmarkIndex": 124.956174
+    },
+    {
+      "date": "2026-07-30",
+      "value": 2130702.9,
+      "benchmarkIndex": 125.06285
+    },
+    {
+      "date": "2026-07-31",
+      "value": 2131565.4,
+      "benchmarkIndex": 125.144753
+    },
+    {
+      "date": "2026-08-03",
+      "value": 2131849.59,
+      "benchmarkIndex": 125.20082
+    },
+    {
+      "date": "2026-08-04",
+      "value": 2131591.87,
+      "benchmarkIndex": 125.230284
+    },
+    {
+      "date": "2026-08-05",
+      "value": 2130835.76,
+      "benchmarkIndex": 125.232686
+    },
+    {
+      "date": "2026-08-06",
+      "value": 2129630.85,
+      "benchmarkIndex": 125.207888
+    },
+    {
+      "date": "2026-08-07",
+      "value": 2128031.64,
+      "benchmarkIndex": 125.156075
+    },
+    {
+      "date": "2026-08-10",
+      "value": 2126096.27,
+      "benchmarkIndex": 125.077753
+    },
+    {
+      "date": "2026-08-11",
+      "value": 2123885.23,
+      "benchmarkIndex": 124.97374
+    },
+    {
+      "date": "2026-08-12",
+      "value": 2121460.03,
+      "benchmarkIndex": 124.845157
+    },
+    {
+      "date": "2026-08-13",
+      "value": 2158881.88,
+      "benchmarkIndex": 124.693405
+    },
+    {
+      "date": "2026-08-14",
+      "value": 2156160,
+      "benchmarkIndex": 124.520146
+    },
+    {
+      "date": "2026-08-17",
+      "value": 2153401.01,
+      "benchmarkIndex": 124.327277
+    },
+    {
+      "date": "2026-08-18",
+      "value": 2150658.9,
+      "benchmarkIndex": 124.116893
+    },
+    {
+      "date": "2026-08-19",
+      "value": 2147982.67,
+      "benchmarkIndex": 123.891262
+    },
+    {
+      "date": "2026-08-20",
+      "value": 2145415.42,
+      "benchmarkIndex": 123.652782
+    },
+    {
+      "date": "2026-08-21",
+      "value": 2142993.61,
+      "benchmarkIndex": 123.403948
+    },
+    {
+      "date": "2026-08-24",
+      "value": 2140746.46,
+      "benchmarkIndex": 123.147311
+    },
+    {
+      "date": "2026-08-25",
+      "value": 2138695.49,
+      "benchmarkIndex": 122.885442
+    },
+    {
+      "date": "2026-08-26",
+      "value": 2136854.28,
+      "benchmarkIndex": 122.62089
+    },
+    {
+      "date": "2026-08-27",
+      "value": 2135228.31,
+      "benchmarkIndex": 122.35615
+    },
+    {
+      "date": "2026-08-28",
+      "value": 2133815.04,
+      "benchmarkIndex": 122.093624
+    },
+    {
+      "date": "2026-08-31",
+      "value": 2132604.13,
+      "benchmarkIndex": 121.835588
+    },
+    {
+      "date": "2026-09-01",
+      "value": 2131577.79,
+      "benchmarkIndex": 121.584164
+    },
+    {
+      "date": "2026-09-02",
+      "value": 2130711.33,
+      "benchmarkIndex": 121.341291
+    },
+    {
+      "date": "2026-09-03",
+      "value": 2137473.82,
+      "benchmarkIndex": 121.108698
+    },
+    {
+      "date": "2026-09-04",
+      "value": 2136826.62,
+      "benchmarkIndex": 120.88789
+    },
+    {
+      "date": "2026-09-07",
+      "value": 2136231.26,
+      "benchmarkIndex": 120.680125
+    },
+    {
+      "date": "2026-09-08",
+      "value": 2135643.18,
+      "benchmarkIndex": 120.486401
+    },
+    {
+      "date": "2026-09-09",
+      "value": 2135015.38,
+      "benchmarkIndex": 120.307453
+    },
+    {
+      "date": "2026-09-10",
+      "value": 2134299.63,
+      "benchmarkIndex": 120.143741
+    },
+    {
+      "date": "2026-09-11",
+      "value": 2133447.66,
+      "benchmarkIndex": 119.995451
+    },
+    {
+      "date": "2026-09-14",
+      "value": 2132412.38,
+      "benchmarkIndex": 119.862498
+    },
+    {
+      "date": "2026-09-15",
+      "value": 2131149.13,
+      "benchmarkIndex": 119.744535
+    },
+    {
+      "date": "2026-09-16",
+      "value": 2129616.82,
+      "benchmarkIndex": 119.640958
+    },
+    {
+      "date": "2026-09-17",
+      "value": 2127779.06,
+      "benchmarkIndex": 119.550921
+    },
+    {
+      "date": "2026-09-18",
+      "value": 2125605.19,
+      "benchmarkIndex": 119.473359
+    },
+    {
+      "date": "2026-09-21",
+      "value": 2123071.15,
+      "benchmarkIndex": 119.407
+    },
+    {
+      "date": "2026-09-22",
+      "value": 2120160.28,
+      "benchmarkIndex": 119.350393
+    },
+    {
+      "date": "2026-09-23",
+      "value": 2116863.86,
+      "benchmarkIndex": 119.301935
+    },
+    {
+      "date": "2026-09-24",
+      "value": 2113181.59,
+      "benchmarkIndex": 119.259897
+    },
+    {
+      "date": "2026-09-25",
+      "value": 2109121.75,
+      "benchmarkIndex": 119.222453
+    },
+    {
+      "date": "2026-09-28",
+      "value": 2104701.26,
+      "benchmarkIndex": 119.187719
+    },
+    {
+      "date": "2026-09-29",
+      "value": 2099945.5,
+      "benchmarkIndex": 119.153776
+    },
+    {
+      "date": "2026-09-30",
+      "value": 2094887.95,
+      "benchmarkIndex": 119.118714
+    },
+    {
+      "date": "2026-10-01",
+      "value": 2089569.65,
+      "benchmarkIndex": 119.080661
+    },
+    {
+      "date": "2026-10-02",
+      "value": 2084038.46,
+      "benchmarkIndex": 119.037816
+    },
+    {
+      "date": "2026-10-05",
+      "value": 2078348.23,
+      "benchmarkIndex": 118.988484
+    },
+    {
+      "date": "2026-10-06",
+      "value": 2072557.82,
+      "benchmarkIndex": 118.931109
+    },
+    {
+      "date": "2026-10-07",
+      "value": 2066729.99,
+      "benchmarkIndex": 118.864298
+    },
+    {
+      "date": "2026-10-08",
+      "value": 2060930.31,
+      "benchmarkIndex": 118.786852
+    },
+    {
+      "date": "2026-10-09",
+      "value": 2055225.9,
+      "benchmarkIndex": 118.697791
+    },
+    {
+      "date": "2026-10-12",
+      "value": 2049684.29,
+      "benchmarkIndex": 118.596369
+    },
+    {
+      "date": "2026-10-13",
+      "value": 2044372.19,
+      "benchmarkIndex": 118.482092
+    },
+    {
+      "date": "2026-10-14",
+      "value": 2039354.37,
+      "benchmarkIndex": 118.354731
+    },
+    {
+      "date": "2026-10-15",
+      "value": 2064692.53,
+      "benchmarkIndex": 118.214331
+    },
+    {
+      "date": "2026-10-16",
+      "value": 2060381.63,
+      "benchmarkIndex": 118.061206
+    },
+    {
+      "date": "2026-10-19",
+      "value": 2056543.81,
+      "benchmarkIndex": 117.895944
+    },
+    {
+      "date": "2026-10-20",
+      "value": 2053226.53,
+      "benchmarkIndex": 117.719397
+    },
+    {
+      "date": "2026-10-21",
+      "value": 2050470.57,
+      "benchmarkIndex": 117.53267
+    },
+    {
+      "date": "2026-10-22",
+      "value": 2048309.5,
+      "benchmarkIndex": 117.337103
+    },
+    {
+      "date": "2026-10-23",
+      "value": 2046769.13,
+      "benchmarkIndex": 117.134255
+    },
+    {
+      "date": "2026-10-26",
+      "value": 2045867.18,
+      "benchmarkIndex": 116.925877
+    },
+    {
+      "date": "2026-10-27",
+      "value": 2045613.09,
+      "benchmarkIndex": 116.713886
+    },
+    {
+      "date": "2026-10-28",
+      "value": 2046007.88,
+      "benchmarkIndex": 116.50034
+    },
+    {
+      "date": "2026-10-29",
+      "value": 2047044.26,
+      "benchmarkIndex": 116.287402
+    },
+    {
+      "date": "2026-10-30",
+      "value": 2048706.76,
+      "benchmarkIndex": 116.07731
+    },
+    {
+      "date": "2026-11-02",
+      "value": 2050972.03,
+      "benchmarkIndex": 115.872343
+    },
+    {
+      "date": "2026-11-03",
+      "value": 2053809.28,
+      "benchmarkIndex": 115.674789
+    },
+    {
+      "date": "2026-11-04",
+      "value": 2057180.84,
+      "benchmarkIndex": 115.486912
+    },
+    {
+      "date": "2026-11-05",
+      "value": 2061042.78,
+      "benchmarkIndex": 115.310918
+    },
+    {
+      "date": "2026-11-06",
+      "value": 2065345.69,
+      "benchmarkIndex": 115.148924
+    },
+    {
+      "date": "2026-11-09",
+      "value": 2070035.6,
+      "benchmarkIndex": 115.002932
+    },
+    {
+      "date": "2026-11-10",
+      "value": 2075054.84,
+      "benchmarkIndex": 114.874798
+    },
+    {
+      "date": "2026-11-11",
+      "value": 2080343.17,
+      "benchmarkIndex": 114.766208
+    },
+    {
+      "date": "2026-11-12",
+      "value": 2085838.79,
+      "benchmarkIndex": 114.678656
+    },
+    {
+      "date": "2026-11-13",
+      "value": 2091479.54,
+      "benchmarkIndex": 114.613427
+    },
+    {
+      "date": "2026-11-16",
+      "value": 2097204,
+      "benchmarkIndex": 114.571575
+    },
+    {
+      "date": "2026-11-17",
+      "value": 2102952.7,
+      "benchmarkIndex": 114.553914
+    },
+    {
+      "date": "2026-11-18",
+      "value": 2108669.19,
+      "benchmarkIndex": 114.561005
+    },
+    {
+      "date": "2026-11-19",
+      "value": 2114301.18,
+      "benchmarkIndex": 114.593152
+    },
+    {
+      "date": "2026-11-20",
+      "value": 2119801.47,
+      "benchmarkIndex": 114.650394
+    },
+    {
+      "date": "2026-11-23",
+      "value": 2125128.92,
+      "benchmarkIndex": 114.73251
+    },
+    {
+      "date": "2026-11-24",
+      "value": 2130249.18,
+      "benchmarkIndex": 114.839017
+    },
+    {
+      "date": "2026-11-25",
+      "value": 2135135.35,
+      "benchmarkIndex": 114.969176
+    },
+    {
+      "date": "2026-11-26",
+      "value": 2139768.39,
+      "benchmarkIndex": 115.122008
+    },
+    {
+      "date": "2026-11-27",
+      "value": 2144137.47,
+      "benchmarkIndex": 115.296297
+    },
+    {
+      "date": "2026-11-30",
+      "value": 2148240.05,
+      "benchmarkIndex": 115.490614
+    }
+  ],
+  "cashFlows": [
+    {
+      "id": "CF-001",
+      "date": "2025-03-07",
+      "type": "deposit",
+      "amount": 45000,
+      "description": "Synthetic external deposit"
+    },
+    {
+      "id": "CF-002",
+      "date": "2025-05-29",
+      "type": "deposit",
+      "amount": 30000,
+      "description": "Synthetic external deposit"
+    },
+    {
+      "id": "CF-009",
+      "date": "2025-06-05",
+      "type": "dividend",
+      "amount": 6500,
+      "description": "Recorded dividend, retained inside portfolio"
+    },
+    {
+      "id": "CF-003",
+      "date": "2025-09-11",
+      "type": "deposit",
+      "amount": 50000,
+      "description": "Synthetic external deposit"
+    },
+    {
+      "id": "CF-010",
+      "date": "2025-09-25",
+      "type": "fee",
+      "amount": 4200,
+      "description": "Recorded fee, already reflected in closing value"
+    },
+    {
+      "id": "CF-004",
+      "date": "2025-12-04",
+      "type": "withdrawal",
+      "amount": 25000,
+      "description": "Synthetic external withdrawal"
+    },
+    {
+      "id": "CF-011",
+      "date": "2026-01-08",
+      "type": "dividend",
+      "amount": 9000,
+      "description": "Recorded dividend, retained inside portfolio"
+    },
+    {
+      "id": "CF-005",
+      "date": "2026-02-19",
+      "type": "deposit",
+      "amount": 35000,
+      "description": "Synthetic external deposit"
+    },
+    {
+      "id": "CF-006",
+      "date": "2026-05-21",
+      "type": "deposit",
+      "amount": 45000,
+      "description": "Synthetic external deposit"
+    },
+    {
+      "id": "CF-012",
+      "date": "2026-06-25",
+      "type": "fee",
+      "amount": 5100,
+      "description": "Recorded fee, already reflected in closing value"
+    },
+    {
+      "id": "CF-007",
+      "date": "2026-08-13",
+      "type": "deposit",
+      "amount": 40000,
+      "description": "Synthetic external deposit"
+    },
+    {
+      "id": "CF-013",
+      "date": "2026-09-03",
+      "type": "dividend",
+      "amount": 7500,
+      "description": "Recorded dividend, retained inside portfolio"
+    },
+    {
+      "id": "CF-008",
+      "date": "2026-10-15",
+      "type": "deposit",
+      "amount": 30000,
+      "description": "Synthetic external deposit"
+    }
+  ]
+}

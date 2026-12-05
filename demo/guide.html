@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Install Malkari Portfolio X-Ray, import local CSVs, understand portfolio look-through and return conventions, and build on the original open-source engine."
+    />
+    <title>Developer guide · Malkari Portfolio X-Ray</title>
+    <link rel="icon" href="./mark.svg" />
+    <link rel="stylesheet" href="./style.css?v=0.1.0" />
+    <style>
+      .guide-top {
+        background: #101e35;
+        padding: 22px 35px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: #cfdbef;
+      }
+      .guide-top nav {
+        display: flex;
+        gap: 24px;
+        font-size: 13px;
+      }
+      .guide {
+        max-width: 1060px;
+        margin: 55px auto;
+        padding: 0 30px;
+      }
+      .guide h1 {
+        font-size: 48px;
+        margin: 17px 0 22px;
+        letter-spacing: -1.7px;
+      }
+      .guide h1 em {
+        font-style: normal;
+        color: var(--blue);
+      }
+      .guide > p {
+        font-size: 16px;
+        line-height: 1.9;
+        color: var(--muted);
+        max-width: 880px;
+      }
+      .guide h2 {
+        font-size: 29px;
+        font-weight: 500;
+        letter-spacing: -0.7px;
+        margin: 55px 0 18px;
+      }
+      .guide h3 {
+        font-size: 19px;
+        font-weight: 550;
+        margin: 27px 0 14px;
+      }
+      .guide a {
+        color: var(--blue);
+      }
+      .guide pre {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--surface);
+        padding: 23px 26px;
+        overflow: auto;
+        font:
+          13px/1.8 ui-monospace,
+          monospace;
+        margin: 22px 0;
+      }
+      .guide .links {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin: 26px 0;
+      }
+      .guide .links a {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 10px 13px;
+        font-size: 13px;
+      }
+      .guide table {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        margin: 20px 0;
+      }
+      .guide td {
+        white-space: normal;
+        font-size: 13px;
+        line-height: 1.8;
+      }
+      .guide th {
+        font-size: 11px;
+      }
+      .guide-note {
+        border-left: 3px solid #5579ec;
+        background: var(--blue-soft);
+        padding: 18px 23px;
+        font-size: 14px;
+        color: var(--muted);
+        line-height: 1.9;
+        margin: 28px 0;
+      }
+      .guide img {
+        width: 100%;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        margin: 20px 0;
+      }
+      .guide-foot {
+        max-width: 1060px;
+        margin: 50px auto 0;
+        padding: 25px 30px;
+        border-top: 1px solid var(--line);
+        display: flex;
+        justify-content: space-between;
+        font-size: 12px;
+        color: var(--muted);
+      }
+      @media (max-width: 760px) {
+        .guide-top {
+          padding: 20px;
+        }
+        .guide-top .brand > span {
+          font-size: 21px;
+        }
+        .guide-top .brand strong {
+          font-size: 6px;
+        }
+        .guide-top nav {
+          gap: 13px;
+          font-size: 11px;
+        }
+        .guide-top nav a:last-child {
+          display: none;
+        }
+        .guide {
+          padding: 0 22px;
+          margin-top: 35px;
+        }
+        .guide h1 {
+          font-size: 36px;
+          letter-spacing: -1.1px;
+        }
+        .guide > p {
+          font-size: 15px;
+        }
+        .guide pre {
+          padding: 18px;
+          font-size: 11px;
+        }
+        .guide h2 {
+          font-size: 26px;
+        }
+        .guide table {
+          min-width: 600px;
+        }
+        .guide .table-wrap {
+          margin: 20px -1px;
+        }
+        .guide-note {
+          font-size: 13px;
+          padding: 17px;
+        }
+        .guide-foot {
+          font-size: 10px;
+          padding: 22px;
+          gap: 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="guide-top">
+      <a class="brand" href="./"
+        ><img src="./mark.svg" alt="" width="39" height="39" /><span
+          >malkari<strong>PORTFOLIO X-RAY</strong></span
+        ></a
+      >
+      <nav>
+        <a href="./">Open workspace</a
+        ><a href="https://github.com/malkarisreenivasulu/malkari-portfolio-xray"
+          >GitHub</a
+        >
+      </nav>
+    </header>
+    <main class="guide">
+      <span class="eyebrow"
+        >ORIGINAL CODE / TRANSPARENT CALCULATIONS / MIT</span
+      >
+      <h1>See the portfolio.<br /><em>Inspect the working.</em></h1>
+      <p>
+        Malkari Portfolio X-Ray reveals the mapped companies beneath a
+        portfolio’s funds and ETFs, shows known overlap, and explains returns
+        using supplied closing values and cash flows. This guide covers the
+        local workflow and the standalone TypeScript calculation package.
+      </p>
+      <div class="links">
+        <a href="#start">Get started</a><a href="#import">Input contracts</a
+        ><a href="#math">Calculation conventions</a
+        ><a href="#sdk">Build with the SDK</a
+        ><a href="./docs/ROADMAP.md">Scope and roadmap</a>
+      </div>
+      <div class="guide-note">
+        v0.1.0 is a local-first research preview. The public examples are
+        synthetic. No broker credentials, live market data, statement upload
+        service, order execution or PMS regulatory certification is included.
+      </div>
+      <h2 id="start">Start with the working demo.</h2>
+      <p>
+        <a href="./">Open the workspace</a> and choose one of three scenarios.
+        “The hidden overlap” shows repeated issuers through different investment
+        sources. “A different allocation” has complete synthetic snapshots. “The
+        honest unknowns” deliberately includes missing/stale data so unavailable
+        results can be inspected.
+      </p>
+      <img
+        src="./shots/overview-light.png"
+        alt="Actual portfolio dashboard with mapped exposure and explainable values"
+        loading="lazy"
+      />
+      <h3>Run it locally</h3>
+      <pre>
+git clone https://github.com/malkarisreenivasulu/malkari-portfolio-xray.git
+cd malkari-portfolio-xray
+npm ci
+npm run site
+python3 -m http.server 4173 --directory site-dist</pre
+      >
+      <p>
+        Open <a href="http://localhost:4173">localhost:4173</a>. Stop the server
+        with Ctrl+C. The release also contains a prebuilt website ZIP: extract
+        it, enter the extracted <code>malkari-portfolio-xray</code> folder and
+        run <code>python3 -m http.server 4173</code>. No account or API key is
+        needed.
+      </p>
+      <h2 id="import">Bring your data, without uploading it.</h2>
+      <p>
+        The Import button accepts documented CSVs or a version 1 JSON backup.
+        Positions are required; other files are optional. The complete staged
+        dataset is validated before it replaces the current one. Imported data
+        lives in browser memory, not automatic localStorage. Reloading returns
+        to a synthetic demo unless you explicitly save and restore a JSON
+        backup.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>File</th>
+              <th>Required fields and meaning</th>
+              <th>Synthetic sample</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Positions</td>
+              <td>
+                positionId, instrumentId, name, kind, value, asOf. Optional
+                sector/account. Kind: stock, fund, etf or cash. All INR values
+                on one common date.
+              </td>
+              <td>
+                <a href="./samples/positions.csv" download>positions.csv</a>
+              </td>
+            </tr>
+            <tr>
+              <td>Fund holdings</td>
+              <td>
+                fundId, underlyingId, name, sector, assetClass, weight, asOf.
+                Weight .12 means 12%. Asset class: equity, cash or other.
+              </td>
+              <td>
+                <a href="./samples/fundHoldings.csv" download
+                  >fundHoldings.csv</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td>Valuations</td>
+              <td>
+                date, value; optional benchmarkIndex. Ascending unique dates.
+                Closing values after end-of-day external flows.
+              </td>
+              <td>
+                <a href="./samples/valuations.csv" download>valuations.csv</a>
+              </td>
+            </tr>
+            <tr>
+              <td>Cash flows</td>
+              <td>
+                id, date, type, amount; optional description. Positive amounts.
+                Type: deposit, withdrawal, fee or dividend.
+              </td>
+              <td>
+                <a href="./samples/cashFlows.csv" download>cashFlows.csv</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="links">
+        <a href="./samples/overlap.json" download>Complete demo JSON</a
+        ><a href="./samples/balanced.json" download>Complete-coverage example</a
+        ><a href="./samples/incomplete.json" download>Incomplete-data example</a
+        ><a href="./docs/DATA_FORMAT.md">Full schema and limits</a>
+      </div>
+      <p>
+        Use stable canonical identifiers consistently. The engine does not
+        fuzzy-match company names, infer sectors, fetch fund holdings or expand
+        nested funds recursively. CAS PDF and native broker exports require a
+        separate normalizer; this release does not parse them.
+      </p>
+      <h2 id="math">The result should explain its assumptions.</h2>
+      <h3>Look-through and overlap</h3>
+      <p>
+        A fund’s mapped underlying value is position value × disclosed weight.
+        The newest snapshot at or before the portfolio date is selected.
+        Unreported weight stays in an explicit remainder. Sector conflicts
+        become unclassified, not a guess.
+      </p>
+      <pre>
+Underlying value = fund position value × disclosed weight
+Known equity overlap(A, B) = sum(min(weightA, weightB))
+                            over shared equity identifiers</pre
+      >
+      <p>
+        Overlap is a known lower bound when snapshots are incomplete. It
+        excludes cash and is not a diversification score. Multiple accounts
+        holding one fund remain one source in an underlying’s drill-down.
+      </p>
+      <h3>Returns and cash flows</h3>
+      <p>
+        Time-weighted return geometrically links the closing-value intervals.
+        Deposits and withdrawals occur at day-end. Fees and retained dividends
+        are already reflected in closing values and are not counted again as
+        external flows.
+      </p>
+      <pre>
+Subperiod return = (closing value − net end-of-day external flow)
+                   / previous closing value − 1
+
+Investment gain = ending − opening − deposits + withdrawals</pre
+      >
+      <p>
+        An external-flow date without its own closing valuation makes TWR
+        unavailable. The tool does not interpolate it. XIRR is annualized
+        ACT/365 and uses a numerical search that reports multiple discovered
+        roots instead of choosing one. TWR is cumulative for the selected
+        period, so it must not be compared directly with annualized XIRR.
+      </p>
+      <p>
+        A matched benchmark starts with the same opening wealth and receives the
+        same external flows at supplied index levels. A price-only index is
+        explicitly flagged. The ending-value gap is not proof of manager skill
+        or factor-adjusted alpha. Read the
+        <a href="./docs/METHODOLOGY.md">full method and numerical limits</a>.
+      </p>
+      <h2 id="sdk">Use the engine in your own application.</h2>
+      <pre>
+npm install https://github.com/malkarisreenivasulu/malkari-portfolio-xray/releases/download/v0.1.0/malkari-portfolio-xray-0.1.0.tgz</pre
+      >
+      <p>
+        The SDK is distributed through GitHub release downloads, not the npm
+        registry. It includes ESM, CommonJS and TypeScript declarations with no
+        runtime dependencies.
+      </p>
+      <pre>
+import { analyzePortfolio, parseDatasetJSON } from 'malkari-portfolio-xray';
+
+const dataset = parseDatasetJSON(yourJSON);
+const result = analyzePortfolio(dataset);
+
+console.log(result.lookThrough.exposures);
+console.log(result.lookThrough.overlaps);
+console.log(result.performance.twr);
+console.log(result.performance.irr);
+console.log(result.issues);</pre
+      >
+      <p>
+        The browser bundle exposes <code>window.MalkariPortfolio</code>. Pure
+        calculation functions also run in Node without a DOM. See the
+        <a href="./docs/API.md">API reference</a> and
+        <a href="./docs/TESTING.md">verification guide</a>.
+      </p>
+      <h2>Share insight deliberately.</h2>
+      <p>
+        The default PNG share card omits portfolio name, account labels, issuer
+        names and amounts. It includes coverage percentages, counts and the
+        snapshot date. Sector names and percentages are opt-in. The JSON backup,
+        CSV exports and research report contain financial details; use them as
+        private working files rather than assuming they are anonymized.
+      </p>
+      <p>
+        Choose Research report to review the snapshot, performance window,
+        source dates and exceptions together. Print / save PDF uses the
+        browser’s print system. It is a research note, not a PMS compliance
+        statement or fee certification.
+      </p>
+      <div class="links">
+        <a href="./">Open workspace</a
+        ><a href="https://github.com/malkarisreenivasulu/malkari-portfolio-xray"
+          >Source and tests</a
+        ><a
+          href="https://github.com/malkarisreenivasulu/malkari-portfolio-xray/releases"
+          >Release downloads</a
+        >
+      </div>
+    </main>
+    <footer class="guide-foot">
+      <span>© 2026 Sreenivasulu Malkari · MIT · Developer preview</span
+      ><span>No live feed · No execution</span>
+    </footer>
+  </body>
+</html>
